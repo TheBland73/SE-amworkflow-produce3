@@ -1,0 +1,12 @@
+{
+  "name": "se-education-delivery-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:e2e": "node tests/e2e_browser.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
+
