@@ -1,0 +1,6745 @@
+{
+  "seed_version": "v2",
+  "demo_password": "Demo@123",
+  "colleges": [
+    {
+      "college_id": 1,
+      "name": "计算机学院"
+    },
+    {
+      "college_id": 2,
+      "name": "数学学院"
+    },
+    {
+      "college_id": 3,
+      "name": "外国语学院"
+    },
+    {
+      "college_id": 4,
+      "name": "教务处"
+    }
+  ],
+  "majors": [
+    {
+      "major_id": 1,
+      "college_id": 1,
+      "name": "软件工程"
+    },
+    {
+      "major_id": 2,
+      "college_id": 2,
+      "name": "数学与应用数学"
+    },
+    {
+      "major_id": 3,
+      "college_id": 3,
+      "name": "英语"
+    }
+  ],
+  "users": [
+    {
+      "user_id": 1,
+      "username": "student_zhangsan",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "student",
+      "name": "张三",
+      "college_id": 1,
+      "data_scope": "self",
+      "disabled": 0
+    },
+    {
+      "user_id": 2,
+      "username": "student_lina",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "student",
+      "name": "李娜",
+      "college_id": 2,
+      "data_scope": "self",
+      "disabled": 0
+    },
+    {
+      "user_id": 3,
+      "username": "teacher_lisi",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "teacher",
+      "name": "李四",
+      "college_id": 2,
+      "data_scope": "self",
+      "disabled": 0
+    },
+    {
+      "user_id": 4,
+      "username": "teacher_wangfang",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "teacher",
+      "name": "王芳",
+      "college_id": 3,
+      "data_scope": "self",
+      "disabled": 0
+    },
+    {
+      "user_id": 5,
+      "username": "admin_wangwu",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "admin",
+      "name": "王五",
+      "college_id": 4,
+      "data_scope": "all",
+      "disabled": 0
+    },
+    {
+      "user_id": 6,
+      "username": "college_admin_math",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "college_admin",
+      "name": "刘洋",
+      "college_id": 2,
+      "data_scope": "college",
+      "disabled": 0
+    },
+    {
+      "user_id": 7,
+      "username": "leader_chen",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "leader",
+      "name": "陈校长",
+      "college_id": 4,
+      "data_scope": "readonly",
+      "disabled": 0
+    },
+    {
+      "user_id": 8,
+      "username": "sysadmin",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "sysadmin",
+      "name": "赵管理",
+      "college_id": 4,
+      "data_scope": "all",
+      "disabled": 0
+    },
+    {
+      "user_id": 9,
+      "username": "teacher_zhang",
+      "password_hash": "b0115a7869c0b375bc882c746103b4081329669382099a8a7d77db4f9e5d5aa8",
+      "role": "teacher",
+      "name": "张伟",
+      "college_id": 1,
+      "data_scope": "self",
+      "disabled": 0
+    }
+  ],
+  "students": [
+    {
+      "student_id": 1,
+      "student_no": "2023001",
+      "name": "张三",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": 1,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 2,
+      "student_no": "2023002",
+      "name": "李娜",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": 2,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 3,
+      "student_no": "2023003",
+      "name": "王强",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 4,
+      "student_no": "2023004",
+      "name": "赵敏",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 5,
+      "student_no": "2023005",
+      "name": "陈晨",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 6,
+      "student_no": "2023006",
+      "name": "刘洋",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 7,
+      "student_no": "2023007",
+      "name": "杨帆",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 8,
+      "student_no": "2023008",
+      "name": "周婷",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 9,
+      "student_no": "2023009",
+      "name": "吴磊",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 10,
+      "student_no": "2023010",
+      "name": "徐静",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 11,
+      "student_no": "2023011",
+      "name": "孙浩",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 12,
+      "student_no": "2023012",
+      "name": "马琳",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 13,
+      "student_no": "2023013",
+      "name": "朱宇",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 14,
+      "student_no": "2023014",
+      "name": "胡悦",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 15,
+      "student_no": "2023015",
+      "name": "郭峰",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 16,
+      "student_no": "2023016",
+      "name": "何雨",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 17,
+      "student_no": "2023017",
+      "name": "高远",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 18,
+      "student_no": "2023018",
+      "name": "林溪",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 19,
+      "student_no": "2023019",
+      "name": "罗翔",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 20,
+      "student_no": "2023020",
+      "name": "郑雪",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 21,
+      "student_no": "2023021",
+      "name": "梁宇",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 22,
+      "student_no": "2023022",
+      "name": "谢楠",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 23,
+      "student_no": "2023023",
+      "name": "宋佳",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 24,
+      "student_no": "2023024",
+      "name": "唐睿",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 25,
+      "student_no": "2023025",
+      "name": "许诺",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2023,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 26,
+      "student_no": "2024026",
+      "name": "韩梅",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 27,
+      "student_no": "2024027",
+      "name": "冯博",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 28,
+      "student_no": "2024028",
+      "name": "邓超",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 29,
+      "student_no": "2024029",
+      "name": "曹颖",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 30,
+      "student_no": "2024030",
+      "name": "彭飞",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 31,
+      "student_no": "2024031",
+      "name": "曾亮",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 32,
+      "student_no": "2024032",
+      "name": "肖然",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 33,
+      "student_no": "2024033",
+      "name": "田蕾",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 34,
+      "student_no": "2024034",
+      "name": "董凯",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 35,
+      "student_no": "2024035",
+      "name": "袁媛",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 36,
+      "student_no": "2024036",
+      "name": "潘毅",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 37,
+      "student_no": "2024037",
+      "name": "于洋",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 38,
+      "student_no": "2024038",
+      "name": "蒋欣",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 39,
+      "student_no": "2024039",
+      "name": "蔡明",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 40,
+      "student_no": "2024040",
+      "name": "余晖",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 41,
+      "student_no": "2024041",
+      "name": "杜鹃",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 42,
+      "student_no": "2024042",
+      "name": "叶凡",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 43,
+      "student_no": "2024043",
+      "name": "程璐",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 44,
+      "student_no": "2024044",
+      "name": "苏航",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 45,
+      "student_no": "2024045",
+      "name": "魏然",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2024,
+      "user_id": null,
+      "status": "EXCHANGE"
+    },
+    {
+      "student_id": 46,
+      "student_no": "2024046",
+      "name": "吕晨",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "SUSPENDED"
+    },
+    {
+      "student_id": 47,
+      "student_no": "2024047",
+      "name": "丁宁",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "SUSPENDED"
+    },
+    {
+      "student_id": 48,
+      "student_no": "2024048",
+      "name": "沈默",
+      "college_id": 1,
+      "major_id": 1,
+      "grade": 2024,
+      "user_id": null,
+      "status": "GRADUATED"
+    },
+    {
+      "student_id": 49,
+      "student_no": "2024049",
+      "name": "任雪",
+      "college_id": 2,
+      "major_id": 2,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    },
+    {
+      "student_id": 50,
+      "student_no": "2024050",
+      "name": "邱阳",
+      "college_id": 3,
+      "major_id": 3,
+      "grade": 2024,
+      "user_id": null,
+      "status": "ACTIVE"
+    }
+  ],
+  "courses": [
+    {
+      "course_id": 1,
+      "course_code": "MATH101",
+      "course_name": "高等数学A",
+      "credit": 4,
+      "category": "必修",
+      "college_id": 2
+    },
+    {
+      "course_id": 2,
+      "course_code": "MATH102",
+      "course_name": "线性代数",
+      "credit": 3,
+      "category": "必修",
+      "college_id": 2
+    },
+    {
+      "course_id": 3,
+      "course_code": "ENGL101",
+      "course_name": "大学英语",
+      "credit": 2,
+      "category": "必修",
+      "college_id": 3
+    },
+    {
+      "course_id": 4,
+      "course_code": "CS101",
+      "course_name": "程序设计基础",
+      "credit": 3,
+      "category": "必修",
+      "college_id": 1
+    },
+    {
+      "course_id": 5,
+      "course_code": "CS201",
+      "course_name": "数据结构",
+      "credit": 4,
+      "category": "必修",
+      "college_id": 1
+    },
+    {
+      "course_id": 6,
+      "course_code": "CS202",
+      "course_name": "数据库原理",
+      "credit": 3,
+      "category": "必修",
+      "college_id": 1
+    },
+    {
+      "course_id": 7,
+      "course_code": "CS203",
+      "course_name": "计算机网络",
+      "credit": 3,
+      "category": "必修",
+      "college_id": 1
+    },
+    {
+      "course_id": 8,
+      "course_code": "MATH201",
+      "course_name": "概率论与数理统计",
+      "credit": 3,
+      "category": "必修",
+      "college_id": 2
+    },
+    {
+      "course_id": 9,
+      "course_code": "GEN101",
+      "course_name": "中国近现代史纲要",
+      "credit": 2,
+      "category": "通识",
+      "college_id": 4
+    },
+    {
+      "course_id": 10,
+      "course_code": "GEN102",
+      "course_name": "大学体育",
+      "credit": 1,
+      "category": "通识",
+      "college_id": 4
+    },
+    {
+      "course_id": 11,
+      "course_code": "AI101",
+      "course_name": "人工智能导论",
+      "credit": 2,
+      "category": "选修",
+      "college_id": 1
+    },
+    {
+      "course_id": 12,
+      "course_code": "ENG201",
+      "course_name": "学术英语写作",
+      "credit": 2,
+      "category": "选修",
+      "college_id": 3
+    },
+    {
+      "course_id": 13,
+      "course_code": "CS204",
+      "course_name": "操作系统",
+      "credit": 4,
+      "category": "必修",
+      "college_id": 1
+    },
+    {
+      "course_id": 14,
+      "course_code": "ART101",
+      "course_name": "设计思维与创新",
+      "credit": 2,
+      "category": "选修",
+      "college_id": 4
+    }
+  ],
+  "classes": [
+    {
+      "class_id": 1,
+      "course_id": 1,
+      "class_code": "MATH101-2026F-02",
+      "term": "2026-fall",
+      "teacher_id": 3,
+      "capacity": 40,
+      "enrolled": 34,
+      "room": "A101",
+      "max_credit": 24
+    },
+    {
+      "class_id": 2,
+      "course_id": 3,
+      "class_code": "ENGL101-2026F-03",
+      "term": "2026-fall",
+      "teacher_id": 4,
+      "capacity": 40,
+      "enrolled": 34,
+      "room": "B203",
+      "max_credit": 24
+    },
+    {
+      "class_id": 3,
+      "course_id": 1,
+      "class_code": "MATH101-2026F-01",
+      "term": "2026-fall",
+      "teacher_id": 9,
+      "capacity": 30,
+      "enrolled": 24,
+      "room": "A102",
+      "max_credit": 24
+    },
+    {
+      "class_id": 4,
+      "course_id": 4,
+      "class_code": "CS101-2026F-02",
+      "term": "2026-fall",
+      "teacher_id": 9,
+      "capacity": 19,
+      "enrolled": 13,
+      "room": "C301",
+      "max_credit": 24
+    },
+    {
+      "class_id": 5,
+      "course_id": 2,
+      "class_code": "MATH102-2026F-03",
+      "term": "2026-fall",
+      "teacher_id": 3,
+      "capacity": 28,
+      "enrolled": 22,
+      "room": "A103",
+      "max_credit": 24
+    },
+    {
+      "class_id": 6,
+      "course_id": 5,
+      "class_code": "CS201-2026F-01",
+      "term": "2026-fall",
+      "teacher_id": 9,
+      "capacity": 31,
+      "enrolled": 25,
+      "room": "C302",
+      "max_credit": 24
+    },
+    {
+      "class_id": 7,
+      "course_id": 6,
+      "class_code": "CS202-2026F-02",
+      "term": "2026-fall",
+      "teacher_id": 9,
+      "capacity": 18,
+      "enrolled": 12,
+      "room": "C303",
+      "max_credit": 24
+    },
+    {
+      "class_id": 8,
+      "course_id": 7,
+      "class_code": "CS203-2026F-03",
+      "term": "2026-fall",
+      "teacher_id": 3,
+      "capacity": 27,
+      "enrolled": 21,
+      "room": "C304",
+      "max_credit": 24
+    },
+    {
+      "class_id": 9,
+      "course_id": 8,
+      "class_code": "MATH201-2026F-01",
+      "term": "2026-fall",
+      "teacher_id": 3,
+      "capacity": 30,
+      "enrolled": 24,
+      "room": "A201",
+      "max_credit": 24
+    },
+    {
+      "class_id": 10,
+      "course_id": 9,
+      "class_code": "GEN101-2026F-02",
+      "term": "2026-fall",
+      "teacher_id": 4,
+      "capacity": 19,
+      "enrolled": 13,
+      "room": "L101",
+      "max_credit": 24
+    },
+    {
+      "class_id": 11,
+      "course_id": 10,
+      "class_code": "GEN102-2026F-03",
+      "term": "2026-fall",
+      "teacher_id": 4,
+      "capacity": 26,
+      "enrolled": 20,
+      "room": "东区操场",
+      "max_credit": 24
+    },
+    {
+      "class_id": 12,
+      "course_id": 11,
+      "class_code": "AI101-2026F-01",
+      "term": "2026-fall",
+      "teacher_id": 3,
+      "capacity": 28,
+      "enrolled": 25,
+      "room": "C305",
+      "max_credit": 24
+    },
+    {
+      "class_id": 13,
+      "course_id": 12,
+      "class_code": "ENG201-2026F-02",
+      "term": "2026-fall",
+      "teacher_id": 4,
+      "capacity": 13,
+      "enrolled": 13,
+      "room": "B204",
+      "max_credit": 24
+    },
+    {
+      "class_id": 14,
+      "course_id": 13,
+      "class_code": "CS204-2026F-03",
+      "term": "2026-fall",
+      "teacher_id": 9,
+      "capacity": 24,
+      "enrolled": 20,
+      "room": "C306",
+      "max_credit": 24
+    }
+  ],
+  "class_schedule": [
+    {
+      "class_id": 1,
+      "weekday": 2,
+      "period_start": 7,
+      "period_end": 8,
+      "room": "A101"
+    },
+    {
+      "class_id": 1,
+      "weekday": 5,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "A101"
+    },
+    {
+      "class_id": 2,
+      "weekday": 2,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "B203"
+    },
+    {
+      "class_id": 2,
+      "weekday": 5,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "B203"
+    },
+    {
+      "class_id": 3,
+      "weekday": 4,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "A102"
+    },
+    {
+      "class_id": 3,
+      "weekday": 1,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "A102"
+    },
+    {
+      "class_id": 4,
+      "weekday": 2,
+      "period_start": 3,
+      "period_end": 4,
+      "room": "C301"
+    },
+    {
+      "class_id": 4,
+      "weekday": 3,
+      "period_start": 3,
+      "period_end": 4,
+      "room": "C301"
+    },
+    {
+      "class_id": 5,
+      "weekday": 1,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "A103"
+    },
+    {
+      "class_id": 5,
+      "weekday": 4,
+      "period_start": 3,
+      "period_end": 4,
+      "room": "A103"
+    },
+    {
+      "class_id": 6,
+      "weekday": 4,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "C302"
+    },
+    {
+      "class_id": 6,
+      "weekday": 3,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "C302"
+    },
+    {
+      "class_id": 7,
+      "weekday": 2,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "C303"
+    },
+    {
+      "class_id": 7,
+      "weekday": 1,
+      "period_start": 7,
+      "period_end": 8,
+      "room": "C303"
+    },
+    {
+      "class_id": 8,
+      "weekday": 5,
+      "period_start": 7,
+      "period_end": 8,
+      "room": "C304"
+    },
+    {
+      "class_id": 8,
+      "weekday": 1,
+      "period_start": 3,
+      "period_end": 4,
+      "room": "C304"
+    },
+    {
+      "class_id": 9,
+      "weekday": 4,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "A201"
+    },
+    {
+      "class_id": 9,
+      "weekday": 1,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "A201"
+    },
+    {
+      "class_id": 10,
+      "weekday": 3,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "L101"
+    },
+    {
+      "class_id": 10,
+      "weekday": 4,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "L101"
+    },
+    {
+      "class_id": 11,
+      "weekday": 1,
+      "period_start": 5,
+      "period_end": 6,
+      "room": "东区操场"
+    },
+    {
+      "class_id": 11,
+      "weekday": 4,
+      "period_start": 3,
+      "period_end": 4,
+      "room": "东区操场"
+    },
+    {
+      "class_id": 12,
+      "weekday": 3,
+      "period_start": 7,
+      "period_end": 8,
+      "room": "C305"
+    },
+    {
+      "class_id": 12,
+      "weekday": 4,
+      "period_start": 7,
+      "period_end": 8,
+      "room": "C305"
+    },
+    {
+      "class_id": 13,
+      "weekday": 3,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "B204"
+    },
+    {
+      "class_id": 13,
+      "weekday": 4,
+      "period_start": 7,
+      "period_end": 8,
+      "room": "B204"
+    },
+    {
+      "class_id": 14,
+      "weekday": 3,
+      "period_start": 1,
+      "period_end": 2,
+      "room": "C306"
+    },
+    {
+      "class_id": 14,
+      "weekday": 5,
+      "period_start": 3,
+      "period_end": 4,
+      "room": "C306"
+    }
+  ],
+  "enrollments": [
+    {
+      "enroll_id": 1,
+      "student_id": 1,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-1-1",
+      "created_at": "2026-09-02T09:01:00+08:00"
+    },
+    {
+      "enroll_id": 2,
+      "student_id": 1,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-1-2",
+      "created_at": "2026-09-03T09:02:00+08:00"
+    },
+    {
+      "enroll_id": 3,
+      "student_id": 1,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-1-4",
+      "created_at": "2026-09-01T09:03:00+08:00"
+    },
+    {
+      "enroll_id": 4,
+      "student_id": 1,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-1-5",
+      "created_at": "2026-09-02T09:04:00+08:00"
+    },
+    {
+      "enroll_id": 5,
+      "student_id": 1,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-1-6",
+      "created_at": "2026-09-03T09:05:00+08:00"
+    },
+    {
+      "enroll_id": 6,
+      "student_id": 1,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-1-12",
+      "created_at": "2026-09-01T09:06:00+08:00"
+    },
+    {
+      "enroll_id": 7,
+      "student_id": 2,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-2-1",
+      "created_at": "2026-09-02T09:07:00+08:00"
+    },
+    {
+      "enroll_id": 8,
+      "student_id": 2,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-2-2",
+      "created_at": "2026-09-03T09:08:00+08:00"
+    },
+    {
+      "enroll_id": 9,
+      "student_id": 2,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-2-5",
+      "created_at": "2026-09-01T09:09:00+08:00"
+    },
+    {
+      "enroll_id": 10,
+      "student_id": 2,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-2-8",
+      "created_at": "2026-09-02T09:10:00+08:00"
+    },
+    {
+      "enroll_id": 11,
+      "student_id": 2,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-2-10",
+      "created_at": "2026-09-03T09:11:00+08:00"
+    },
+    {
+      "enroll_id": 12,
+      "student_id": 2,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-2-13",
+      "created_at": "2026-09-01T09:12:00+08:00"
+    },
+    {
+      "enroll_id": 13,
+      "student_id": 3,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-3-2",
+      "created_at": "2026-09-02T09:13:00+08:00"
+    },
+    {
+      "enroll_id": 14,
+      "student_id": 3,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-3-12",
+      "created_at": "2026-09-03T09:14:00+08:00"
+    },
+    {
+      "enroll_id": 15,
+      "student_id": 3,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-3-5",
+      "created_at": "2026-09-01T09:15:00+08:00"
+    },
+    {
+      "enroll_id": 16,
+      "student_id": 3,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-3-10",
+      "created_at": "2026-09-02T09:16:00+08:00"
+    },
+    {
+      "enroll_id": 17,
+      "student_id": 3,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-3-3",
+      "created_at": "2026-09-03T09:17:00+08:00"
+    },
+    {
+      "enroll_id": 18,
+      "student_id": 3,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-3-8",
+      "created_at": "2026-09-01T09:18:00+08:00"
+    },
+    {
+      "enroll_id": 19,
+      "student_id": 4,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-4-1",
+      "created_at": "2026-09-02T09:19:00+08:00"
+    },
+    {
+      "enroll_id": 20,
+      "student_id": 4,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-4-3",
+      "created_at": "2026-09-03T09:20:00+08:00"
+    },
+    {
+      "enroll_id": 21,
+      "student_id": 4,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-4-8",
+      "created_at": "2026-09-01T09:21:00+08:00"
+    },
+    {
+      "enroll_id": 22,
+      "student_id": 4,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-4-13",
+      "created_at": "2026-09-02T09:22:00+08:00"
+    },
+    {
+      "enroll_id": 23,
+      "student_id": 4,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-4-6",
+      "created_at": "2026-09-03T09:23:00+08:00"
+    },
+    {
+      "enroll_id": 24,
+      "student_id": 4,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-4-11",
+      "created_at": "2026-09-01T09:24:00+08:00"
+    },
+    {
+      "enroll_id": 25,
+      "student_id": 5,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-5-1",
+      "created_at": "2026-09-02T09:25:00+08:00"
+    },
+    {
+      "enroll_id": 26,
+      "student_id": 5,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-5-2",
+      "created_at": "2026-09-03T09:26:00+08:00"
+    },
+    {
+      "enroll_id": 27,
+      "student_id": 5,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-5-6",
+      "created_at": "2026-09-01T09:27:00+08:00"
+    },
+    {
+      "enroll_id": 28,
+      "student_id": 5,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-5-11",
+      "created_at": "2026-09-02T09:28:00+08:00"
+    },
+    {
+      "enroll_id": 29,
+      "student_id": 5,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-5-4",
+      "created_at": "2026-09-03T09:29:00+08:00"
+    },
+    {
+      "enroll_id": 30,
+      "student_id": 5,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-5-9",
+      "created_at": "2026-09-01T09:30:00+08:00"
+    },
+    {
+      "enroll_id": 31,
+      "student_id": 6,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-6-2",
+      "created_at": "2026-09-02T09:31:00+08:00"
+    },
+    {
+      "enroll_id": 32,
+      "student_id": 6,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-6-9",
+      "created_at": "2026-09-03T09:32:00+08:00"
+    },
+    {
+      "enroll_id": 33,
+      "student_id": 6,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-6-14",
+      "created_at": "2026-09-01T09:33:00+08:00"
+    },
+    {
+      "enroll_id": 34,
+      "student_id": 6,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-6-7",
+      "created_at": "2026-09-02T09:34:00+08:00"
+    },
+    {
+      "enroll_id": 35,
+      "student_id": 6,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-6-12",
+      "created_at": "2026-09-03T09:35:00+08:00"
+    },
+    {
+      "enroll_id": 36,
+      "student_id": 6,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-6-5",
+      "created_at": "2026-09-01T09:36:00+08:00"
+    },
+    {
+      "enroll_id": 37,
+      "student_id": 7,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-7-1",
+      "created_at": "2026-09-02T09:37:00+08:00"
+    },
+    {
+      "enroll_id": 38,
+      "student_id": 7,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-7-12",
+      "created_at": "2026-09-03T09:38:00+08:00"
+    },
+    {
+      "enroll_id": 39,
+      "student_id": 7,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-7-5",
+      "created_at": "2026-09-01T09:39:00+08:00"
+    },
+    {
+      "enroll_id": 40,
+      "student_id": 7,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-7-10",
+      "created_at": "2026-09-02T09:40:00+08:00"
+    },
+    {
+      "enroll_id": 41,
+      "student_id": 7,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-7-3",
+      "created_at": "2026-09-03T09:41:00+08:00"
+    },
+    {
+      "enroll_id": 42,
+      "student_id": 7,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-7-8",
+      "created_at": "2026-09-01T09:42:00+08:00"
+    },
+    {
+      "enroll_id": 43,
+      "student_id": 8,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-8-1",
+      "created_at": "2026-09-02T09:43:00+08:00"
+    },
+    {
+      "enroll_id": 44,
+      "student_id": 8,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-8-2",
+      "created_at": "2026-09-03T09:44:00+08:00"
+    },
+    {
+      "enroll_id": 45,
+      "student_id": 8,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-8-3",
+      "created_at": "2026-09-01T09:45:00+08:00"
+    },
+    {
+      "enroll_id": 46,
+      "student_id": 8,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-8-8",
+      "created_at": "2026-09-02T09:46:00+08:00"
+    },
+    {
+      "enroll_id": 47,
+      "student_id": 8,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-8-13",
+      "created_at": "2026-09-03T09:47:00+08:00"
+    },
+    {
+      "enroll_id": 48,
+      "student_id": 8,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-8-6",
+      "created_at": "2026-09-01T09:48:00+08:00"
+    },
+    {
+      "enroll_id": 49,
+      "student_id": 9,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-9-2",
+      "created_at": "2026-09-02T09:49:00+08:00"
+    },
+    {
+      "enroll_id": 50,
+      "student_id": 9,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-9-6",
+      "created_at": "2026-09-03T09:00:00+08:00"
+    },
+    {
+      "enroll_id": 51,
+      "student_id": 9,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-9-11",
+      "created_at": "2026-09-01T09:01:00+08:00"
+    },
+    {
+      "enroll_id": 52,
+      "student_id": 9,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-9-4",
+      "created_at": "2026-09-02T09:02:00+08:00"
+    },
+    {
+      "enroll_id": 53,
+      "student_id": 9,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-9-9",
+      "created_at": "2026-09-03T09:03:00+08:00"
+    },
+    {
+      "enroll_id": 54,
+      "student_id": 9,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-9-14",
+      "created_at": "2026-09-01T09:04:00+08:00"
+    },
+    {
+      "enroll_id": 55,
+      "student_id": 10,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-10-1",
+      "created_at": "2026-09-02T09:05:00+08:00"
+    },
+    {
+      "enroll_id": 56,
+      "student_id": 10,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-10-9",
+      "created_at": "2026-09-03T09:06:00+08:00"
+    },
+    {
+      "enroll_id": 57,
+      "student_id": 10,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-10-14",
+      "created_at": "2026-09-01T09:07:00+08:00"
+    },
+    {
+      "enroll_id": 58,
+      "student_id": 10,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-10-7",
+      "created_at": "2026-09-02T09:08:00+08:00"
+    },
+    {
+      "enroll_id": 59,
+      "student_id": 10,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-10-12",
+      "created_at": "2026-09-03T09:09:00+08:00"
+    },
+    {
+      "enroll_id": 60,
+      "student_id": 10,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-10-5",
+      "created_at": "2026-09-01T09:10:00+08:00"
+    },
+    {
+      "enroll_id": 61,
+      "student_id": 11,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-11-1",
+      "created_at": "2026-09-02T09:11:00+08:00"
+    },
+    {
+      "enroll_id": 62,
+      "student_id": 11,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-11-2",
+      "created_at": "2026-09-03T09:12:00+08:00"
+    },
+    {
+      "enroll_id": 63,
+      "student_id": 11,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-11-12",
+      "created_at": "2026-09-01T09:13:00+08:00"
+    },
+    {
+      "enroll_id": 64,
+      "student_id": 11,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-11-5",
+      "created_at": "2026-09-02T09:14:00+08:00"
+    },
+    {
+      "enroll_id": 65,
+      "student_id": 11,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-11-10",
+      "created_at": "2026-09-03T09:15:00+08:00"
+    },
+    {
+      "enroll_id": 66,
+      "student_id": 11,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-11-3",
+      "created_at": "2026-09-01T09:16:00+08:00"
+    },
+    {
+      "enroll_id": 67,
+      "student_id": 12,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-12-2",
+      "created_at": "2026-09-02T09:17:00+08:00"
+    },
+    {
+      "enroll_id": 68,
+      "student_id": 12,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-12-3",
+      "created_at": "2026-09-03T09:18:00+08:00"
+    },
+    {
+      "enroll_id": 69,
+      "student_id": 12,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-12-8",
+      "created_at": "2026-09-01T09:19:00+08:00"
+    },
+    {
+      "enroll_id": 70,
+      "student_id": 12,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-12-13",
+      "created_at": "2026-09-02T09:20:00+08:00"
+    },
+    {
+      "enroll_id": 71,
+      "student_id": 12,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-12-6",
+      "created_at": "2026-09-03T09:21:00+08:00"
+    },
+    {
+      "enroll_id": 72,
+      "student_id": 12,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-12-11",
+      "created_at": "2026-09-01T09:22:00+08:00"
+    },
+    {
+      "enroll_id": 73,
+      "student_id": 13,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-13-1",
+      "created_at": "2026-09-02T09:23:00+08:00"
+    },
+    {
+      "enroll_id": 74,
+      "student_id": 13,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-13-6",
+      "created_at": "2026-09-03T09:24:00+08:00"
+    },
+    {
+      "enroll_id": 75,
+      "student_id": 13,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-13-11",
+      "created_at": "2026-09-01T09:25:00+08:00"
+    },
+    {
+      "enroll_id": 76,
+      "student_id": 13,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-13-4",
+      "created_at": "2026-09-02T09:26:00+08:00"
+    },
+    {
+      "enroll_id": 77,
+      "student_id": 13,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-13-9",
+      "created_at": "2026-09-03T09:27:00+08:00"
+    },
+    {
+      "enroll_id": 78,
+      "student_id": 13,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-13-14",
+      "created_at": "2026-09-01T09:28:00+08:00"
+    },
+    {
+      "enroll_id": 79,
+      "student_id": 14,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-14-1",
+      "created_at": "2026-09-02T09:29:00+08:00"
+    },
+    {
+      "enroll_id": 80,
+      "student_id": 14,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-14-2",
+      "created_at": "2026-09-03T09:30:00+08:00"
+    },
+    {
+      "enroll_id": 81,
+      "student_id": 14,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-14-9",
+      "created_at": "2026-09-01T09:31:00+08:00"
+    },
+    {
+      "enroll_id": 82,
+      "student_id": 14,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-14-14",
+      "created_at": "2026-09-02T09:32:00+08:00"
+    },
+    {
+      "enroll_id": 83,
+      "student_id": 14,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-14-7",
+      "created_at": "2026-09-03T09:33:00+08:00"
+    },
+    {
+      "enroll_id": 84,
+      "student_id": 14,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-14-12",
+      "created_at": "2026-09-01T09:34:00+08:00"
+    },
+    {
+      "enroll_id": 85,
+      "student_id": 15,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-15-2",
+      "created_at": "2026-09-02T09:35:00+08:00"
+    },
+    {
+      "enroll_id": 86,
+      "student_id": 15,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-15-12",
+      "created_at": "2026-09-03T09:36:00+08:00"
+    },
+    {
+      "enroll_id": 87,
+      "student_id": 15,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-15-5",
+      "created_at": "2026-09-01T09:37:00+08:00"
+    },
+    {
+      "enroll_id": 88,
+      "student_id": 15,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-15-10",
+      "created_at": "2026-09-02T09:38:00+08:00"
+    },
+    {
+      "enroll_id": 89,
+      "student_id": 15,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-15-3",
+      "created_at": "2026-09-03T09:39:00+08:00"
+    },
+    {
+      "enroll_id": 90,
+      "student_id": 15,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-15-8",
+      "created_at": "2026-09-01T09:40:00+08:00"
+    },
+    {
+      "enroll_id": 91,
+      "student_id": 16,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-16-1",
+      "created_at": "2026-09-02T09:41:00+08:00"
+    },
+    {
+      "enroll_id": 92,
+      "student_id": 16,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-16-3",
+      "created_at": "2026-09-03T09:42:00+08:00"
+    },
+    {
+      "enroll_id": 93,
+      "student_id": 16,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-16-8",
+      "created_at": "2026-09-01T09:43:00+08:00"
+    },
+    {
+      "enroll_id": 94,
+      "student_id": 16,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-16-13",
+      "created_at": "2026-09-02T09:44:00+08:00"
+    },
+    {
+      "enroll_id": 95,
+      "student_id": 16,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-16-6",
+      "created_at": "2026-09-03T09:45:00+08:00"
+    },
+    {
+      "enroll_id": 96,
+      "student_id": 16,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-16-11",
+      "created_at": "2026-09-01T09:46:00+08:00"
+    },
+    {
+      "enroll_id": 97,
+      "student_id": 17,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-17-1",
+      "created_at": "2026-09-02T09:47:00+08:00"
+    },
+    {
+      "enroll_id": 98,
+      "student_id": 17,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-17-2",
+      "created_at": "2026-09-03T09:48:00+08:00"
+    },
+    {
+      "enroll_id": 99,
+      "student_id": 17,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-17-6",
+      "created_at": "2026-09-01T09:49:00+08:00"
+    },
+    {
+      "enroll_id": 100,
+      "student_id": 17,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-17-11",
+      "created_at": "2026-09-02T09:00:00+08:00"
+    },
+    {
+      "enroll_id": 101,
+      "student_id": 17,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-17-4",
+      "created_at": "2026-09-03T09:01:00+08:00"
+    },
+    {
+      "enroll_id": 102,
+      "student_id": 17,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-17-9",
+      "created_at": "2026-09-01T09:02:00+08:00"
+    },
+    {
+      "enroll_id": 103,
+      "student_id": 18,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-18-2",
+      "created_at": "2026-09-02T09:03:00+08:00"
+    },
+    {
+      "enroll_id": 104,
+      "student_id": 18,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-18-9",
+      "created_at": "2026-09-03T09:04:00+08:00"
+    },
+    {
+      "enroll_id": 105,
+      "student_id": 18,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-18-14",
+      "created_at": "2026-09-01T09:05:00+08:00"
+    },
+    {
+      "enroll_id": 106,
+      "student_id": 18,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-18-7",
+      "created_at": "2026-09-02T09:06:00+08:00"
+    },
+    {
+      "enroll_id": 107,
+      "student_id": 18,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-18-12",
+      "created_at": "2026-09-03T09:07:00+08:00"
+    },
+    {
+      "enroll_id": 108,
+      "student_id": 18,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-18-5",
+      "created_at": "2026-09-01T09:08:00+08:00"
+    },
+    {
+      "enroll_id": 109,
+      "student_id": 19,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-19-1",
+      "created_at": "2026-09-02T09:09:00+08:00"
+    },
+    {
+      "enroll_id": 110,
+      "student_id": 19,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-19-12",
+      "created_at": "2026-09-03T09:10:00+08:00"
+    },
+    {
+      "enroll_id": 111,
+      "student_id": 19,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-19-5",
+      "created_at": "2026-09-01T09:11:00+08:00"
+    },
+    {
+      "enroll_id": 112,
+      "student_id": 19,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-19-10",
+      "created_at": "2026-09-02T09:12:00+08:00"
+    },
+    {
+      "enroll_id": 113,
+      "student_id": 19,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-19-3",
+      "created_at": "2026-09-03T09:13:00+08:00"
+    },
+    {
+      "enroll_id": 114,
+      "student_id": 19,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-19-8",
+      "created_at": "2026-09-01T09:14:00+08:00"
+    },
+    {
+      "enroll_id": 115,
+      "student_id": 20,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-20-1",
+      "created_at": "2026-09-02T09:15:00+08:00"
+    },
+    {
+      "enroll_id": 116,
+      "student_id": 20,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-20-2",
+      "created_at": "2026-09-03T09:16:00+08:00"
+    },
+    {
+      "enroll_id": 117,
+      "student_id": 20,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-20-3",
+      "created_at": "2026-09-01T09:17:00+08:00"
+    },
+    {
+      "enroll_id": 118,
+      "student_id": 20,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-20-8",
+      "created_at": "2026-09-02T09:18:00+08:00"
+    },
+    {
+      "enroll_id": 119,
+      "student_id": 20,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-20-13",
+      "created_at": "2026-09-03T09:19:00+08:00"
+    },
+    {
+      "enroll_id": 120,
+      "student_id": 20,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-20-6",
+      "created_at": "2026-09-01T09:20:00+08:00"
+    },
+    {
+      "enroll_id": 121,
+      "student_id": 21,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-21-2",
+      "created_at": "2026-09-02T09:21:00+08:00"
+    },
+    {
+      "enroll_id": 122,
+      "student_id": 21,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-21-6",
+      "created_at": "2026-09-03T09:22:00+08:00"
+    },
+    {
+      "enroll_id": 123,
+      "student_id": 21,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-21-11",
+      "created_at": "2026-09-01T09:23:00+08:00"
+    },
+    {
+      "enroll_id": 124,
+      "student_id": 21,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-21-4",
+      "created_at": "2026-09-02T09:24:00+08:00"
+    },
+    {
+      "enroll_id": 125,
+      "student_id": 21,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-21-9",
+      "created_at": "2026-09-03T09:25:00+08:00"
+    },
+    {
+      "enroll_id": 126,
+      "student_id": 21,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-21-14",
+      "created_at": "2026-09-01T09:26:00+08:00"
+    },
+    {
+      "enroll_id": 127,
+      "student_id": 22,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-22-1",
+      "created_at": "2026-09-02T09:27:00+08:00"
+    },
+    {
+      "enroll_id": 128,
+      "student_id": 22,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-22-9",
+      "created_at": "2026-09-03T09:28:00+08:00"
+    },
+    {
+      "enroll_id": 129,
+      "student_id": 22,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-22-14",
+      "created_at": "2026-09-01T09:29:00+08:00"
+    },
+    {
+      "enroll_id": 130,
+      "student_id": 22,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-22-7",
+      "created_at": "2026-09-02T09:30:00+08:00"
+    },
+    {
+      "enroll_id": 131,
+      "student_id": 22,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-22-12",
+      "created_at": "2026-09-03T09:31:00+08:00"
+    },
+    {
+      "enroll_id": 132,
+      "student_id": 22,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-22-5",
+      "created_at": "2026-09-01T09:32:00+08:00"
+    },
+    {
+      "enroll_id": 133,
+      "student_id": 23,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-23-1",
+      "created_at": "2026-09-02T09:33:00+08:00"
+    },
+    {
+      "enroll_id": 134,
+      "student_id": 23,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-23-2",
+      "created_at": "2026-09-03T09:34:00+08:00"
+    },
+    {
+      "enroll_id": 135,
+      "student_id": 23,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-23-12",
+      "created_at": "2026-09-01T09:35:00+08:00"
+    },
+    {
+      "enroll_id": 136,
+      "student_id": 23,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-23-5",
+      "created_at": "2026-09-02T09:36:00+08:00"
+    },
+    {
+      "enroll_id": 137,
+      "student_id": 23,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-23-10",
+      "created_at": "2026-09-03T09:37:00+08:00"
+    },
+    {
+      "enroll_id": 138,
+      "student_id": 23,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-23-3",
+      "created_at": "2026-09-01T09:38:00+08:00"
+    },
+    {
+      "enroll_id": 139,
+      "student_id": 24,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-24-2",
+      "created_at": "2026-09-02T09:39:00+08:00"
+    },
+    {
+      "enroll_id": 140,
+      "student_id": 24,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-24-3",
+      "created_at": "2026-09-03T09:40:00+08:00"
+    },
+    {
+      "enroll_id": 141,
+      "student_id": 24,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-24-8",
+      "created_at": "2026-09-01T09:41:00+08:00"
+    },
+    {
+      "enroll_id": 142,
+      "student_id": 24,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-24-13",
+      "created_at": "2026-09-02T09:42:00+08:00"
+    },
+    {
+      "enroll_id": 143,
+      "student_id": 24,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-24-6",
+      "created_at": "2026-09-03T09:43:00+08:00"
+    },
+    {
+      "enroll_id": 144,
+      "student_id": 24,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-24-11",
+      "created_at": "2026-09-01T09:44:00+08:00"
+    },
+    {
+      "enroll_id": 145,
+      "student_id": 25,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-25-1",
+      "created_at": "2026-09-02T09:45:00+08:00"
+    },
+    {
+      "enroll_id": 146,
+      "student_id": 25,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-25-6",
+      "created_at": "2026-09-03T09:46:00+08:00"
+    },
+    {
+      "enroll_id": 147,
+      "student_id": 25,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-25-11",
+      "created_at": "2026-09-01T09:47:00+08:00"
+    },
+    {
+      "enroll_id": 148,
+      "student_id": 25,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-25-4",
+      "created_at": "2026-09-02T09:48:00+08:00"
+    },
+    {
+      "enroll_id": 149,
+      "student_id": 25,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-25-9",
+      "created_at": "2026-09-03T09:49:00+08:00"
+    },
+    {
+      "enroll_id": 150,
+      "student_id": 25,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-25-14",
+      "created_at": "2026-09-01T09:00:00+08:00"
+    },
+    {
+      "enroll_id": 151,
+      "student_id": 26,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-26-1",
+      "created_at": "2026-09-02T09:01:00+08:00"
+    },
+    {
+      "enroll_id": 152,
+      "student_id": 26,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-26-2",
+      "created_at": "2026-09-03T09:02:00+08:00"
+    },
+    {
+      "enroll_id": 153,
+      "student_id": 26,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-26-9",
+      "created_at": "2026-09-01T09:03:00+08:00"
+    },
+    {
+      "enroll_id": 154,
+      "student_id": 26,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-26-14",
+      "created_at": "2026-09-02T09:04:00+08:00"
+    },
+    {
+      "enroll_id": 155,
+      "student_id": 26,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-26-7",
+      "created_at": "2026-09-03T09:05:00+08:00"
+    },
+    {
+      "enroll_id": 156,
+      "student_id": 26,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-26-12",
+      "created_at": "2026-09-01T09:06:00+08:00"
+    },
+    {
+      "enroll_id": 157,
+      "student_id": 27,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-27-2",
+      "created_at": "2026-09-02T09:07:00+08:00"
+    },
+    {
+      "enroll_id": 158,
+      "student_id": 27,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-27-12",
+      "created_at": "2026-09-03T09:08:00+08:00"
+    },
+    {
+      "enroll_id": 159,
+      "student_id": 27,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-27-5",
+      "created_at": "2026-09-01T09:09:00+08:00"
+    },
+    {
+      "enroll_id": 160,
+      "student_id": 27,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-27-10",
+      "created_at": "2026-09-02T09:10:00+08:00"
+    },
+    {
+      "enroll_id": 161,
+      "student_id": 27,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-27-3",
+      "created_at": "2026-09-03T09:11:00+08:00"
+    },
+    {
+      "enroll_id": 162,
+      "student_id": 27,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-27-8",
+      "created_at": "2026-09-01T09:12:00+08:00"
+    },
+    {
+      "enroll_id": 163,
+      "student_id": 28,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-28-1",
+      "created_at": "2026-09-02T09:13:00+08:00"
+    },
+    {
+      "enroll_id": 164,
+      "student_id": 28,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-28-3",
+      "created_at": "2026-09-03T09:14:00+08:00"
+    },
+    {
+      "enroll_id": 165,
+      "student_id": 28,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-28-8",
+      "created_at": "2026-09-01T09:15:00+08:00"
+    },
+    {
+      "enroll_id": 166,
+      "student_id": 28,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-28-13",
+      "created_at": "2026-09-02T09:16:00+08:00"
+    },
+    {
+      "enroll_id": 167,
+      "student_id": 28,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-28-6",
+      "created_at": "2026-09-03T09:17:00+08:00"
+    },
+    {
+      "enroll_id": 168,
+      "student_id": 28,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-28-11",
+      "created_at": "2026-09-01T09:18:00+08:00"
+    },
+    {
+      "enroll_id": 169,
+      "student_id": 29,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-29-1",
+      "created_at": "2026-09-02T09:19:00+08:00"
+    },
+    {
+      "enroll_id": 170,
+      "student_id": 29,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-29-2",
+      "created_at": "2026-09-03T09:20:00+08:00"
+    },
+    {
+      "enroll_id": 171,
+      "student_id": 29,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-29-6",
+      "created_at": "2026-09-01T09:21:00+08:00"
+    },
+    {
+      "enroll_id": 172,
+      "student_id": 29,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-29-11",
+      "created_at": "2026-09-02T09:22:00+08:00"
+    },
+    {
+      "enroll_id": 173,
+      "student_id": 29,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-29-4",
+      "created_at": "2026-09-03T09:23:00+08:00"
+    },
+    {
+      "enroll_id": 174,
+      "student_id": 29,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-29-9",
+      "created_at": "2026-09-01T09:24:00+08:00"
+    },
+    {
+      "enroll_id": 175,
+      "student_id": 30,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-30-2",
+      "created_at": "2026-09-02T09:25:00+08:00"
+    },
+    {
+      "enroll_id": 176,
+      "student_id": 30,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-30-9",
+      "created_at": "2026-09-03T09:26:00+08:00"
+    },
+    {
+      "enroll_id": 177,
+      "student_id": 30,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-30-14",
+      "created_at": "2026-09-01T09:27:00+08:00"
+    },
+    {
+      "enroll_id": 178,
+      "student_id": 30,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-30-7",
+      "created_at": "2026-09-02T09:28:00+08:00"
+    },
+    {
+      "enroll_id": 179,
+      "student_id": 30,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-30-12",
+      "created_at": "2026-09-03T09:29:00+08:00"
+    },
+    {
+      "enroll_id": 180,
+      "student_id": 30,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-30-5",
+      "created_at": "2026-09-01T09:30:00+08:00"
+    },
+    {
+      "enroll_id": 181,
+      "student_id": 31,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-31-1",
+      "created_at": "2026-09-02T09:31:00+08:00"
+    },
+    {
+      "enroll_id": 182,
+      "student_id": 31,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-31-12",
+      "created_at": "2026-09-03T09:32:00+08:00"
+    },
+    {
+      "enroll_id": 183,
+      "student_id": 31,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-31-5",
+      "created_at": "2026-09-01T09:33:00+08:00"
+    },
+    {
+      "enroll_id": 184,
+      "student_id": 31,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-31-10",
+      "created_at": "2026-09-02T09:34:00+08:00"
+    },
+    {
+      "enroll_id": 185,
+      "student_id": 31,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-31-3",
+      "created_at": "2026-09-03T09:35:00+08:00"
+    },
+    {
+      "enroll_id": 186,
+      "student_id": 31,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-31-8",
+      "created_at": "2026-09-01T09:36:00+08:00"
+    },
+    {
+      "enroll_id": 187,
+      "student_id": 32,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-32-1",
+      "created_at": "2026-09-02T09:37:00+08:00"
+    },
+    {
+      "enroll_id": 188,
+      "student_id": 32,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-32-2",
+      "created_at": "2026-09-03T09:38:00+08:00"
+    },
+    {
+      "enroll_id": 189,
+      "student_id": 32,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-32-3",
+      "created_at": "2026-09-01T09:39:00+08:00"
+    },
+    {
+      "enroll_id": 190,
+      "student_id": 32,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-32-8",
+      "created_at": "2026-09-02T09:40:00+08:00"
+    },
+    {
+      "enroll_id": 191,
+      "student_id": 32,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-32-13",
+      "created_at": "2026-09-03T09:41:00+08:00"
+    },
+    {
+      "enroll_id": 192,
+      "student_id": 32,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-32-6",
+      "created_at": "2026-09-01T09:42:00+08:00"
+    },
+    {
+      "enroll_id": 193,
+      "student_id": 33,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-33-2",
+      "created_at": "2026-09-02T09:43:00+08:00"
+    },
+    {
+      "enroll_id": 194,
+      "student_id": 33,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-33-6",
+      "created_at": "2026-09-03T09:44:00+08:00"
+    },
+    {
+      "enroll_id": 195,
+      "student_id": 33,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-33-11",
+      "created_at": "2026-09-01T09:45:00+08:00"
+    },
+    {
+      "enroll_id": 196,
+      "student_id": 33,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-33-4",
+      "created_at": "2026-09-02T09:46:00+08:00"
+    },
+    {
+      "enroll_id": 197,
+      "student_id": 33,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-33-9",
+      "created_at": "2026-09-03T09:47:00+08:00"
+    },
+    {
+      "enroll_id": 198,
+      "student_id": 33,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-33-14",
+      "created_at": "2026-09-01T09:48:00+08:00"
+    },
+    {
+      "enroll_id": 199,
+      "student_id": 34,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-34-1",
+      "created_at": "2026-09-02T09:49:00+08:00"
+    },
+    {
+      "enroll_id": 200,
+      "student_id": 34,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-34-9",
+      "created_at": "2026-09-03T09:00:00+08:00"
+    },
+    {
+      "enroll_id": 201,
+      "student_id": 34,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-34-14",
+      "created_at": "2026-09-01T09:01:00+08:00"
+    },
+    {
+      "enroll_id": 202,
+      "student_id": 34,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-34-7",
+      "created_at": "2026-09-02T09:02:00+08:00"
+    },
+    {
+      "enroll_id": 203,
+      "student_id": 34,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-34-12",
+      "created_at": "2026-09-03T09:03:00+08:00"
+    },
+    {
+      "enroll_id": 204,
+      "student_id": 34,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-34-5",
+      "created_at": "2026-09-01T09:04:00+08:00"
+    },
+    {
+      "enroll_id": 205,
+      "student_id": 35,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-35-1",
+      "created_at": "2026-09-02T09:05:00+08:00"
+    },
+    {
+      "enroll_id": 206,
+      "student_id": 35,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-35-2",
+      "created_at": "2026-09-03T09:06:00+08:00"
+    },
+    {
+      "enroll_id": 207,
+      "student_id": 35,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-35-12",
+      "created_at": "2026-09-01T09:07:00+08:00"
+    },
+    {
+      "enroll_id": 208,
+      "student_id": 35,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-35-5",
+      "created_at": "2026-09-02T09:08:00+08:00"
+    },
+    {
+      "enroll_id": 209,
+      "student_id": 35,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-35-10",
+      "created_at": "2026-09-03T09:09:00+08:00"
+    },
+    {
+      "enroll_id": 210,
+      "student_id": 35,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-35-3",
+      "created_at": "2026-09-01T09:10:00+08:00"
+    },
+    {
+      "enroll_id": 211,
+      "student_id": 36,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-36-2",
+      "created_at": "2026-09-02T09:11:00+08:00"
+    },
+    {
+      "enroll_id": 212,
+      "student_id": 36,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-36-3",
+      "created_at": "2026-09-03T09:12:00+08:00"
+    },
+    {
+      "enroll_id": 213,
+      "student_id": 36,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-36-8",
+      "created_at": "2026-09-01T09:13:00+08:00"
+    },
+    {
+      "enroll_id": 214,
+      "student_id": 36,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-36-13",
+      "created_at": "2026-09-02T09:14:00+08:00"
+    },
+    {
+      "enroll_id": 215,
+      "student_id": 36,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-36-6",
+      "created_at": "2026-09-03T09:15:00+08:00"
+    },
+    {
+      "enroll_id": 216,
+      "student_id": 36,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-36-11",
+      "created_at": "2026-09-01T09:16:00+08:00"
+    },
+    {
+      "enroll_id": 217,
+      "student_id": 37,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-37-1",
+      "created_at": "2026-09-02T09:17:00+08:00"
+    },
+    {
+      "enroll_id": 218,
+      "student_id": 37,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-37-6",
+      "created_at": "2026-09-03T09:18:00+08:00"
+    },
+    {
+      "enroll_id": 219,
+      "student_id": 37,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-37-11",
+      "created_at": "2026-09-01T09:19:00+08:00"
+    },
+    {
+      "enroll_id": 220,
+      "student_id": 37,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-37-4",
+      "created_at": "2026-09-02T09:20:00+08:00"
+    },
+    {
+      "enroll_id": 221,
+      "student_id": 37,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-37-9",
+      "created_at": "2026-09-03T09:21:00+08:00"
+    },
+    {
+      "enroll_id": 222,
+      "student_id": 37,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-37-14",
+      "created_at": "2026-09-01T09:22:00+08:00"
+    },
+    {
+      "enroll_id": 223,
+      "student_id": 38,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-38-1",
+      "created_at": "2026-09-02T09:23:00+08:00"
+    },
+    {
+      "enroll_id": 224,
+      "student_id": 38,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-38-2",
+      "created_at": "2026-09-03T09:24:00+08:00"
+    },
+    {
+      "enroll_id": 225,
+      "student_id": 38,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-38-9",
+      "created_at": "2026-09-01T09:25:00+08:00"
+    },
+    {
+      "enroll_id": 226,
+      "student_id": 38,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-38-14",
+      "created_at": "2026-09-02T09:26:00+08:00"
+    },
+    {
+      "enroll_id": 227,
+      "student_id": 38,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-38-7",
+      "created_at": "2026-09-03T09:27:00+08:00"
+    },
+    {
+      "enroll_id": 228,
+      "student_id": 38,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-38-12",
+      "created_at": "2026-09-01T09:28:00+08:00"
+    },
+    {
+      "enroll_id": 229,
+      "student_id": 39,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-39-2",
+      "created_at": "2026-09-02T09:29:00+08:00"
+    },
+    {
+      "enroll_id": 230,
+      "student_id": 39,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-39-12",
+      "created_at": "2026-09-03T09:30:00+08:00"
+    },
+    {
+      "enroll_id": 231,
+      "student_id": 39,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-39-5",
+      "created_at": "2026-09-01T09:31:00+08:00"
+    },
+    {
+      "enroll_id": 232,
+      "student_id": 39,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-39-10",
+      "created_at": "2026-09-02T09:32:00+08:00"
+    },
+    {
+      "enroll_id": 233,
+      "student_id": 39,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-39-3",
+      "created_at": "2026-09-03T09:33:00+08:00"
+    },
+    {
+      "enroll_id": 234,
+      "student_id": 39,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-39-8",
+      "created_at": "2026-09-01T09:34:00+08:00"
+    },
+    {
+      "enroll_id": 235,
+      "student_id": 40,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-40-1",
+      "created_at": "2026-09-02T09:35:00+08:00"
+    },
+    {
+      "enroll_id": 236,
+      "student_id": 40,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-40-3",
+      "created_at": "2026-09-03T09:36:00+08:00"
+    },
+    {
+      "enroll_id": 237,
+      "student_id": 40,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-40-8",
+      "created_at": "2026-09-01T09:37:00+08:00"
+    },
+    {
+      "enroll_id": 238,
+      "student_id": 40,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-40-13",
+      "created_at": "2026-09-02T09:38:00+08:00"
+    },
+    {
+      "enroll_id": 239,
+      "student_id": 40,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-40-6",
+      "created_at": "2026-09-03T09:39:00+08:00"
+    },
+    {
+      "enroll_id": 240,
+      "student_id": 40,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-40-11",
+      "created_at": "2026-09-01T09:40:00+08:00"
+    },
+    {
+      "enroll_id": 241,
+      "student_id": 41,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-41-1",
+      "created_at": "2026-09-02T09:41:00+08:00"
+    },
+    {
+      "enroll_id": 242,
+      "student_id": 41,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-41-2",
+      "created_at": "2026-09-03T09:42:00+08:00"
+    },
+    {
+      "enroll_id": 243,
+      "student_id": 41,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-41-6",
+      "created_at": "2026-09-01T09:43:00+08:00"
+    },
+    {
+      "enroll_id": 244,
+      "student_id": 41,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-41-11",
+      "created_at": "2026-09-02T09:44:00+08:00"
+    },
+    {
+      "enroll_id": 245,
+      "student_id": 41,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-41-4",
+      "created_at": "2026-09-03T09:45:00+08:00"
+    },
+    {
+      "enroll_id": 246,
+      "student_id": 41,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-41-9",
+      "created_at": "2026-09-01T09:46:00+08:00"
+    },
+    {
+      "enroll_id": 247,
+      "student_id": 42,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-42-2",
+      "created_at": "2026-09-02T09:47:00+08:00"
+    },
+    {
+      "enroll_id": 248,
+      "student_id": 42,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-42-9",
+      "created_at": "2026-09-03T09:48:00+08:00"
+    },
+    {
+      "enroll_id": 249,
+      "student_id": 42,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-42-14",
+      "created_at": "2026-09-01T09:49:00+08:00"
+    },
+    {
+      "enroll_id": 250,
+      "student_id": 42,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-42-7",
+      "created_at": "2026-09-02T09:00:00+08:00"
+    },
+    {
+      "enroll_id": 251,
+      "student_id": 42,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-42-12",
+      "created_at": "2026-09-03T09:01:00+08:00"
+    },
+    {
+      "enroll_id": 252,
+      "student_id": 42,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-42-5",
+      "created_at": "2026-09-01T09:02:00+08:00"
+    },
+    {
+      "enroll_id": 253,
+      "student_id": 43,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-43-1",
+      "created_at": "2026-09-02T09:03:00+08:00"
+    },
+    {
+      "enroll_id": 254,
+      "student_id": 43,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-43-12",
+      "created_at": "2026-09-03T09:04:00+08:00"
+    },
+    {
+      "enroll_id": 255,
+      "student_id": 43,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-43-5",
+      "created_at": "2026-09-01T09:05:00+08:00"
+    },
+    {
+      "enroll_id": 256,
+      "student_id": 43,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-43-10",
+      "created_at": "2026-09-02T09:06:00+08:00"
+    },
+    {
+      "enroll_id": 257,
+      "student_id": 43,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-43-3",
+      "created_at": "2026-09-03T09:07:00+08:00"
+    },
+    {
+      "enroll_id": 258,
+      "student_id": 43,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-43-8",
+      "created_at": "2026-09-01T09:08:00+08:00"
+    },
+    {
+      "enroll_id": 259,
+      "student_id": 44,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-44-1",
+      "created_at": "2026-09-02T09:09:00+08:00"
+    },
+    {
+      "enroll_id": 260,
+      "student_id": 44,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-44-2",
+      "created_at": "2026-09-03T09:10:00+08:00"
+    },
+    {
+      "enroll_id": 261,
+      "student_id": 44,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-44-3",
+      "created_at": "2026-09-01T09:11:00+08:00"
+    },
+    {
+      "enroll_id": 262,
+      "student_id": 44,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-44-8",
+      "created_at": "2026-09-02T09:12:00+08:00"
+    },
+    {
+      "enroll_id": 263,
+      "student_id": 44,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-44-13",
+      "created_at": "2026-09-03T09:13:00+08:00"
+    },
+    {
+      "enroll_id": 264,
+      "student_id": 44,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-44-6",
+      "created_at": "2026-09-01T09:14:00+08:00"
+    },
+    {
+      "enroll_id": 265,
+      "student_id": 45,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-45-2",
+      "created_at": "2026-09-02T09:15:00+08:00"
+    },
+    {
+      "enroll_id": 266,
+      "student_id": 45,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-45-6",
+      "created_at": "2026-09-03T09:16:00+08:00"
+    },
+    {
+      "enroll_id": 267,
+      "student_id": 45,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-45-11",
+      "created_at": "2026-09-01T09:17:00+08:00"
+    },
+    {
+      "enroll_id": 268,
+      "student_id": 45,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-45-4",
+      "created_at": "2026-09-02T09:18:00+08:00"
+    },
+    {
+      "enroll_id": 269,
+      "student_id": 45,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-45-9",
+      "created_at": "2026-09-03T09:19:00+08:00"
+    },
+    {
+      "enroll_id": 270,
+      "student_id": 45,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-45-14",
+      "created_at": "2026-09-01T09:20:00+08:00"
+    },
+    {
+      "enroll_id": 271,
+      "student_id": 46,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-46-1",
+      "created_at": "2026-09-02T09:21:00+08:00"
+    },
+    {
+      "enroll_id": 272,
+      "student_id": 46,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-46-9",
+      "created_at": "2026-09-03T09:22:00+08:00"
+    },
+    {
+      "enroll_id": 273,
+      "student_id": 46,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-46-14",
+      "created_at": "2026-09-01T09:23:00+08:00"
+    },
+    {
+      "enroll_id": 274,
+      "student_id": 46,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-46-7",
+      "created_at": "2026-09-02T09:24:00+08:00"
+    },
+    {
+      "enroll_id": 275,
+      "student_id": 46,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-46-12",
+      "created_at": "2026-09-03T09:25:00+08:00"
+    },
+    {
+      "enroll_id": 276,
+      "student_id": 46,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-46-5",
+      "created_at": "2026-09-01T09:26:00+08:00"
+    },
+    {
+      "enroll_id": 277,
+      "student_id": 47,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-47-1",
+      "created_at": "2026-09-02T09:27:00+08:00"
+    },
+    {
+      "enroll_id": 278,
+      "student_id": 47,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-47-2",
+      "created_at": "2026-09-03T09:28:00+08:00"
+    },
+    {
+      "enroll_id": 279,
+      "student_id": 47,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-47-12",
+      "created_at": "2026-09-01T09:29:00+08:00"
+    },
+    {
+      "enroll_id": 280,
+      "student_id": 47,
+      "class_id": 5,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-47-5",
+      "created_at": "2026-09-02T09:30:00+08:00"
+    },
+    {
+      "enroll_id": 281,
+      "student_id": 47,
+      "class_id": 10,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-47-10",
+      "created_at": "2026-09-03T09:31:00+08:00"
+    },
+    {
+      "enroll_id": 282,
+      "student_id": 47,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-47-3",
+      "created_at": "2026-09-01T09:32:00+08:00"
+    },
+    {
+      "enroll_id": 283,
+      "student_id": 48,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-48-2",
+      "created_at": "2026-09-02T09:33:00+08:00"
+    },
+    {
+      "enroll_id": 284,
+      "student_id": 48,
+      "class_id": 3,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-48-3",
+      "created_at": "2026-09-03T09:34:00+08:00"
+    },
+    {
+      "enroll_id": 285,
+      "student_id": 48,
+      "class_id": 8,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-48-8",
+      "created_at": "2026-09-01T09:35:00+08:00"
+    },
+    {
+      "enroll_id": 286,
+      "student_id": 48,
+      "class_id": 13,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-48-13",
+      "created_at": "2026-09-02T09:36:00+08:00"
+    },
+    {
+      "enroll_id": 287,
+      "student_id": 48,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-48-6",
+      "created_at": "2026-09-03T09:37:00+08:00"
+    },
+    {
+      "enroll_id": 288,
+      "student_id": 48,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-48-11",
+      "created_at": "2026-09-01T09:38:00+08:00"
+    },
+    {
+      "enroll_id": 289,
+      "student_id": 49,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-49-1",
+      "created_at": "2026-09-02T09:39:00+08:00"
+    },
+    {
+      "enroll_id": 290,
+      "student_id": 49,
+      "class_id": 6,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-49-6",
+      "created_at": "2026-09-03T09:40:00+08:00"
+    },
+    {
+      "enroll_id": 291,
+      "student_id": 49,
+      "class_id": 11,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-49-11",
+      "created_at": "2026-09-01T09:41:00+08:00"
+    },
+    {
+      "enroll_id": 292,
+      "student_id": 49,
+      "class_id": 4,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-49-4",
+      "created_at": "2026-09-02T09:42:00+08:00"
+    },
+    {
+      "enroll_id": 293,
+      "student_id": 49,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-49-9",
+      "created_at": "2026-09-03T09:43:00+08:00"
+    },
+    {
+      "enroll_id": 294,
+      "student_id": 49,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-49-14",
+      "created_at": "2026-09-01T09:44:00+08:00"
+    },
+    {
+      "enroll_id": 295,
+      "student_id": 50,
+      "class_id": 1,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-50-1",
+      "created_at": "2026-09-02T09:45:00+08:00"
+    },
+    {
+      "enroll_id": 296,
+      "student_id": 50,
+      "class_id": 2,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-50-2",
+      "created_at": "2026-09-03T09:46:00+08:00"
+    },
+    {
+      "enroll_id": 297,
+      "student_id": 50,
+      "class_id": 9,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-50-9",
+      "created_at": "2026-09-01T09:47:00+08:00"
+    },
+    {
+      "enroll_id": 298,
+      "student_id": 50,
+      "class_id": 14,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-50-14",
+      "created_at": "2026-09-02T09:48:00+08:00"
+    },
+    {
+      "enroll_id": 299,
+      "student_id": 50,
+      "class_id": 7,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-50-7",
+      "created_at": "2026-09-03T09:49:00+08:00"
+    },
+    {
+      "enroll_id": 300,
+      "student_id": 50,
+      "class_id": 12,
+      "state": "ENROLLED",
+      "idempotency_key": "seed-v2-enroll-50-12",
+      "created_at": "2026-09-01T09:00:00+08:00"
+    }
+  ],
+  "waitlist": [
+    {
+      "wait_id": 1,
+      "student_id": 3,
+      "class_id": 13,
+      "queued_at": "2026-09-03T10:00:00+08:00",
+      "state": "WAITING"
+    },
+    {
+      "wait_id": 2,
+      "student_id": 5,
+      "class_id": 13,
+      "queued_at": "2026-09-03T10:01:00+08:00",
+      "state": "WAITING"
+    },
+    {
+      "wait_id": 3,
+      "student_id": 6,
+      "class_id": 13,
+      "queued_at": "2026-09-03T10:02:00+08:00",
+      "state": "WAITING"
+    },
+    {
+      "wait_id": 4,
+      "student_id": 7,
+      "class_id": 13,
+      "queued_at": "2026-09-03T10:03:00+08:00",
+      "state": "WAITING"
+    }
+  ],
+  "grades": [
+    {
+      "grade_id": 1,
+      "student_id": 1,
+      "class_id": 1,
+      "usual_score": 88,
+      "final_score": 83,
+      "total_score": 85,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 2,
+      "student_id": 1,
+      "class_id": 2,
+      "usual_score": 82,
+      "final_score": 75,
+      "total_score": 78,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 3,
+      "student_id": 1,
+      "class_id": 4,
+      "usual_score": 95,
+      "final_score": 90,
+      "total_score": 92,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 4,
+      "student_id": 1,
+      "class_id": 5,
+      "usual_score": 80,
+      "final_score": 70,
+      "total_score": 74,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 5,
+      "student_id": 1,
+      "class_id": 6,
+      "usual_score": 85,
+      "final_score": 79,
+      "total_score": 81,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 6,
+      "student_id": 1,
+      "class_id": 12,
+      "usual_score": 88,
+      "final_score": 82,
+      "total_score": 84,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 7,
+      "student_id": 2,
+      "class_id": 1,
+      "usual_score": 90,
+      "final_score": 87,
+      "total_score": 88,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 8,
+      "student_id": 2,
+      "class_id": 2,
+      "usual_score": 85,
+      "final_score": 78,
+      "total_score": 81,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 9,
+      "student_id": 2,
+      "class_id": 5,
+      "usual_score": 76,
+      "final_score": 72,
+      "total_score": 74,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 10,
+      "student_id": 2,
+      "class_id": 8,
+      "usual_score": 83,
+      "final_score": 76,
+      "total_score": 79,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 11,
+      "student_id": 2,
+      "class_id": 10,
+      "usual_score": 92,
+      "final_score": 89,
+      "total_score": 90,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 12,
+      "student_id": 2,
+      "class_id": 13,
+      "usual_score": 70,
+      "final_score": 67,
+      "total_score": 68,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 13,
+      "student_id": 3,
+      "class_id": 2,
+      "usual_score": 62,
+      "final_score": 71,
+      "total_score": 67,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 14,
+      "student_id": 3,
+      "class_id": 12,
+      "usual_score": 94,
+      "final_score": 91,
+      "total_score": 92,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 15,
+      "student_id": 3,
+      "class_id": 5,
+      "usual_score": 95,
+      "final_score": 72,
+      "total_score": 81,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 16,
+      "student_id": 3,
+      "class_id": 10,
+      "usual_score": 72,
+      "final_score": 57,
+      "total_score": 63,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 17,
+      "student_id": 3,
+      "class_id": 3,
+      "usual_score": 73,
+      "final_score": 88,
+      "total_score": 82,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 18,
+      "student_id": 3,
+      "class_id": 8,
+      "usual_score": 89,
+      "final_score": 73,
+      "total_score": 79,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 19,
+      "student_id": 4,
+      "class_id": 1,
+      "usual_score": 58,
+      "final_score": 67,
+      "total_score": 63,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 20,
+      "student_id": 4,
+      "class_id": 3,
+      "usual_score": 80,
+      "final_score": 51,
+      "total_score": 63,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 21,
+      "student_id": 4,
+      "class_id": 8,
+      "usual_score": 96,
+      "final_score": 86,
+      "total_score": 90,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 22,
+      "student_id": 4,
+      "class_id": 13,
+      "usual_score": 73,
+      "final_score": 71,
+      "total_score": 72,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 23,
+      "student_id": 4,
+      "class_id": 6,
+      "usual_score": 74,
+      "final_score": 52,
+      "total_score": 61,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 24,
+      "student_id": 4,
+      "class_id": 11,
+      "usual_score": 90,
+      "final_score": 87,
+      "total_score": 88,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 25,
+      "student_id": 5,
+      "class_id": 1,
+      "usual_score": 65,
+      "final_score": 80,
+      "total_score": 74,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 26,
+      "student_id": 5,
+      "class_id": 2,
+      "usual_score": 76,
+      "final_score": 97,
+      "total_score": 89,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 27,
+      "student_id": 5,
+      "class_id": 6,
+      "usual_score": 81,
+      "final_score": 65,
+      "total_score": 71,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 28,
+      "student_id": 5,
+      "class_id": 11,
+      "usual_score": 58,
+      "final_score": 50,
+      "total_score": 53,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 29,
+      "student_id": 5,
+      "class_id": 4,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 30,
+      "student_id": 5,
+      "class_id": 9,
+      "usual_score": 75,
+      "final_score": 66,
+      "total_score": 70,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 31,
+      "student_id": 6,
+      "class_id": 2,
+      "usual_score": 83,
+      "final_score": 60,
+      "total_score": 69,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 32,
+      "student_id": 6,
+      "class_id": 9,
+      "usual_score": 82,
+      "final_score": 79,
+      "total_score": 80,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 33,
+      "student_id": 6,
+      "class_id": 14,
+      "usual_score": 59,
+      "final_score": 64,
+      "total_score": 62,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 34,
+      "student_id": 6,
+      "class_id": 7,
+      "usual_score": 60,
+      "final_score": 95,
+      "total_score": 81,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 35,
+      "student_id": 6,
+      "class_id": 12,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 36,
+      "student_id": 6,
+      "class_id": 5,
+      "usual_score": 77,
+      "final_score": 61,
+      "total_score": 67,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 37,
+      "student_id": 7,
+      "class_id": 1,
+      "usual_score": 79,
+      "final_score": 56,
+      "total_score": 65,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 38,
+      "student_id": 7,
+      "class_id": 12,
+      "usual_score": 83,
+      "final_score": 93,
+      "total_score": 89,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 39,
+      "student_id": 7,
+      "class_id": 5,
+      "usual_score": 84,
+      "final_score": 74,
+      "total_score": 78,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 40,
+      "student_id": 7,
+      "class_id": 10,
+      "usual_score": 61,
+      "final_score": 59,
+      "total_score": 60,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 41,
+      "student_id": 7,
+      "class_id": 3,
+      "usual_score": 62,
+      "final_score": 90,
+      "total_score": 79,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 42,
+      "student_id": 7,
+      "class_id": 8,
+      "usual_score": 78,
+      "final_score": 75,
+      "total_score": 76,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 43,
+      "student_id": 8,
+      "class_id": 1,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 44,
+      "student_id": 8,
+      "class_id": 2,
+      "usual_score": 58,
+      "final_score": 86,
+      "total_score": 75,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 45,
+      "student_id": 8,
+      "class_id": 3,
+      "usual_score": 69,
+      "final_score": 53,
+      "total_score": 59,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 46,
+      "student_id": 8,
+      "class_id": 8,
+      "usual_score": 85,
+      "final_score": 88,
+      "total_score": 87,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 47,
+      "student_id": 8,
+      "class_id": 13,
+      "usual_score": 62,
+      "final_score": 73,
+      "total_score": 69,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 48,
+      "student_id": 8,
+      "class_id": 6,
+      "usual_score": 63,
+      "final_score": 54,
+      "total_score": 58,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 49,
+      "student_id": 9,
+      "class_id": 2,
+      "usual_score": 65,
+      "final_score": 49,
+      "total_score": 55,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 50,
+      "student_id": 9,
+      "class_id": 6,
+      "usual_score": 70,
+      "final_score": 67,
+      "total_score": 68,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 51,
+      "student_id": 9,
+      "class_id": 11,
+      "usual_score": 86,
+      "final_score": 52,
+      "total_score": 66,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 52,
+      "student_id": 9,
+      "class_id": 4,
+      "usual_score": 87,
+      "final_score": 83,
+      "total_score": 85,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 53,
+      "student_id": 9,
+      "class_id": 9,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 54,
+      "student_id": 9,
+      "class_id": 14,
+      "usual_score": 80,
+      "final_score": 53,
+      "total_score": 64,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 55,
+      "student_id": 10,
+      "class_id": 1,
+      "usual_score": 61,
+      "final_score": 95,
+      "total_score": 81,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 56,
+      "student_id": 10,
+      "class_id": 9,
+      "usual_score": 71,
+      "final_score": 81,
+      "total_score": 77,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 57,
+      "student_id": 10,
+      "class_id": 7,
+      "usual_score": 88,
+      "final_score": 97,
+      "total_score": 93,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 58,
+      "student_id": 10,
+      "class_id": 12,
+      "usual_score": 65,
+      "final_score": 82,
+      "total_score": 75,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 59,
+      "student_id": 10,
+      "class_id": 5,
+      "usual_score": 66,
+      "final_score": 63,
+      "total_score": 64,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 60,
+      "student_id": 11,
+      "class_id": 1,
+      "usual_score": 68,
+      "final_score": 58,
+      "total_score": 62,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 61,
+      "student_id": 11,
+      "class_id": 2,
+      "usual_score": 79,
+      "final_score": 75,
+      "total_score": 77,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 62,
+      "student_id": 11,
+      "class_id": 12,
+      "usual_score": 72,
+      "final_score": 95,
+      "total_score": 86,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 63,
+      "student_id": 11,
+      "class_id": 5,
+      "usual_score": 73,
+      "final_score": 76,
+      "total_score": 75,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 64,
+      "student_id": 11,
+      "class_id": 10,
+      "usual_score": 89,
+      "final_score": 61,
+      "total_score": 72,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 65,
+      "student_id": 11,
+      "class_id": 3,
+      "usual_score": 90,
+      "final_score": 92,
+      "total_score": 91,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 66,
+      "student_id": 12,
+      "class_id": 2,
+      "usual_score": 86,
+      "final_score": 88,
+      "total_score": 87,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 67,
+      "student_id": 12,
+      "class_id": 3,
+      "usual_score": 58,
+      "final_score": 55,
+      "total_score": 56,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 68,
+      "student_id": 12,
+      "class_id": 8,
+      "usual_score": 74,
+      "final_score": 90,
+      "total_score": 84,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 69,
+      "student_id": 12,
+      "class_id": 6,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 70,
+      "student_id": 12,
+      "class_id": 11,
+      "usual_score": 68,
+      "final_score": 91,
+      "total_score": 82,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 71,
+      "student_id": 13,
+      "class_id": 1,
+      "usual_score": 82,
+      "final_score": 84,
+      "total_score": 83,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 72,
+      "student_id": 13,
+      "class_id": 6,
+      "usual_score": 59,
+      "final_score": 69,
+      "total_score": 65,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 73,
+      "student_id": 13,
+      "class_id": 11,
+      "usual_score": 75,
+      "final_score": 54,
+      "total_score": 62,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 74,
+      "student_id": 13,
+      "class_id": 4,
+      "usual_score": 76,
+      "final_score": 85,
+      "total_score": 81,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 75,
+      "student_id": 13,
+      "class_id": 9,
+      "usual_score": 92,
+      "final_score": 70,
+      "total_score": 79,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 76,
+      "student_id": 14,
+      "class_id": 1,
+      "usual_score": 89,
+      "final_score": 97,
+      "total_score": 94,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 77,
+      "student_id": 14,
+      "class_id": 2,
+      "usual_score": 61,
+      "final_score": 64,
+      "total_score": 63,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 78,
+      "student_id": 14,
+      "class_id": 9,
+      "usual_score": 60,
+      "final_score": 83,
+      "total_score": 74,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 79,
+      "student_id": 14,
+      "class_id": 14,
+      "usual_score": 76,
+      "final_score": 68,
+      "total_score": 71,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 80,
+      "student_id": 14,
+      "class_id": 7,
+      "usual_score": 77,
+      "final_score": 49,
+      "total_score": 60,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 81,
+      "student_id": 15,
+      "class_id": 2,
+      "usual_score": 68,
+      "final_score": 77,
+      "total_score": 73,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 82,
+      "student_id": 15,
+      "class_id": 5,
+      "usual_score": 62,
+      "final_score": 78,
+      "total_score": 72,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 83,
+      "student_id": 15,
+      "class_id": 10,
+      "usual_score": 78,
+      "final_score": 63,
+      "total_score": 69,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 84,
+      "student_id": 15,
+      "class_id": 3,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 85,
+      "student_id": 15,
+      "class_id": 8,
+      "usual_score": 95,
+      "final_score": 79,
+      "total_score": 85,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 86,
+      "student_id": 16,
+      "class_id": 1,
+      "usual_score": 64,
+      "final_score": 73,
+      "total_score": 69,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 87,
+      "student_id": 16,
+      "class_id": 3,
+      "usual_score": 86,
+      "final_score": 57,
+      "total_score": 69,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 88,
+      "student_id": 16,
+      "class_id": 8,
+      "usual_score": 63,
+      "final_score": 92,
+      "total_score": 80,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 89,
+      "student_id": 16,
+      "class_id": 13,
+      "usual_score": 79,
+      "final_score": 77,
+      "total_score": 78,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 90,
+      "student_id": 16,
+      "class_id": 6,
+      "usual_score": 80,
+      "final_score": 58,
+      "total_score": 67,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 91,
+      "student_id": 17,
+      "class_id": 1,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 92,
+      "student_id": 17,
+      "class_id": 2,
+      "usual_score": 82,
+      "final_score": 53,
+      "total_score": 65,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 93,
+      "student_id": 17,
+      "class_id": 6,
+      "usual_score": 87,
+      "final_score": 71,
+      "total_score": 77,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 94,
+      "student_id": 17,
+      "class_id": 4,
+      "usual_score": 65,
+      "final_score": 87,
+      "total_score": 78,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 95,
+      "student_id": 17,
+      "class_id": 9,
+      "usual_score": 81,
+      "final_score": 72,
+      "total_score": 76,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 96,
+      "student_id": 18,
+      "class_id": 2,
+      "usual_score": 89,
+      "final_score": 66,
+      "total_score": 75,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 97,
+      "student_id": 18,
+      "class_id": 9,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 98,
+      "student_id": 18,
+      "class_id": 14,
+      "usual_score": 65,
+      "final_score": 70,
+      "total_score": 68,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 99,
+      "student_id": 18,
+      "class_id": 7,
+      "usual_score": 66,
+      "final_score": 51,
+      "total_score": 57,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 100,
+      "student_id": 18,
+      "class_id": 12,
+      "usual_score": 82,
+      "final_score": 86,
+      "total_score": 84,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 101,
+      "student_id": 18,
+      "class_id": 5,
+      "usual_score": 83,
+      "final_score": 67,
+      "total_score": 73,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 102,
+      "student_id": 19,
+      "class_id": 1,
+      "usual_score": 85,
+      "final_score": 62,
+      "total_score": 71,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 103,
+      "student_id": 19,
+      "class_id": 12,
+      "usual_score": 89,
+      "final_score": 49,
+      "total_score": 65,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 104,
+      "student_id": 19,
+      "class_id": 5,
+      "usual_score": 90,
+      "final_score": 80,
+      "total_score": 84,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 105,
+      "student_id": 19,
+      "class_id": 3,
+      "usual_score": 68,
+      "final_score": 96,
+      "total_score": 85,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 106,
+      "student_id": 19,
+      "class_id": 8,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 107,
+      "student_id": 20,
+      "class_id": 1,
+      "usual_score": 92,
+      "final_score": 75,
+      "total_score": 82,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 108,
+      "student_id": 20,
+      "class_id": 2,
+      "usual_score": 64,
+      "final_score": 92,
+      "total_score": 81,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 109,
+      "student_id": 20,
+      "class_id": 3,
+      "usual_score": 75,
+      "final_score": 59,
+      "total_score": 65,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 110,
+      "student_id": 20,
+      "class_id": 13,
+      "usual_score": 68,
+      "final_score": 79,
+      "total_score": 75,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 111,
+      "student_id": 20,
+      "class_id": 6,
+      "usual_score": 69,
+      "final_score": 60,
+      "total_score": 64,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 112,
+      "student_id": 21,
+      "class_id": 2,
+      "usual_score": 71,
+      "final_score": 55,
+      "total_score": 61,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 113,
+      "student_id": 21,
+      "class_id": 6,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 114,
+      "student_id": 21,
+      "class_id": 11,
+      "usual_score": 92,
+      "final_score": 58,
+      "total_score": 72,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 115,
+      "student_id": 21,
+      "class_id": 4,
+      "usual_score": 93,
+      "final_score": 89,
+      "total_score": 91,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 116,
+      "student_id": 21,
+      "class_id": 14,
+      "usual_score": 86,
+      "final_score": 59,
+      "total_score": 70,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 117,
+      "student_id": 22,
+      "class_id": 1,
+      "usual_score": 67,
+      "final_score": 51,
+      "total_score": 57,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 118,
+      "student_id": 22,
+      "class_id": 14,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 119,
+      "student_id": 22,
+      "class_id": 12,
+      "usual_score": 71,
+      "final_score": 88,
+      "total_score": 81,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 120,
+      "student_id": 22,
+      "class_id": 5,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 121,
+      "student_id": 23,
+      "class_id": 1,
+      "usual_score": 74,
+      "final_score": 64,
+      "total_score": 68,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 122,
+      "student_id": 23,
+      "class_id": 2,
+      "usual_score": 85,
+      "final_score": 81,
+      "total_score": 83,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 123,
+      "student_id": 23,
+      "class_id": 12,
+      "usual_score": 78,
+      "final_score": 51,
+      "total_score": 62,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 124,
+      "student_id": 23,
+      "class_id": 5,
+      "usual_score": 79,
+      "final_score": 82,
+      "total_score": 81,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 125,
+      "student_id": 23,
+      "class_id": 10,
+      "usual_score": 95,
+      "final_score": 67,
+      "total_score": 78,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 126,
+      "student_id": 23,
+      "class_id": 3,
+      "usual_score": 96,
+      "final_score": 48,
+      "total_score": 67,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 127,
+      "student_id": 24,
+      "class_id": 2,
+      "usual_score": 92,
+      "final_score": 94,
+      "total_score": 93,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 128,
+      "student_id": 24,
+      "class_id": 3,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 129,
+      "student_id": 24,
+      "class_id": 8,
+      "usual_score": 80,
+      "final_score": 96,
+      "total_score": 90,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 130,
+      "student_id": 24,
+      "class_id": 13,
+      "usual_score": 96,
+      "final_score": 81,
+      "total_score": 87,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 131,
+      "student_id": 24,
+      "class_id": 11,
+      "usual_score": 74,
+      "final_score": 97,
+      "total_score": 88,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 132,
+      "student_id": 25,
+      "class_id": 1,
+      "usual_score": 88,
+      "final_score": 90,
+      "total_score": 89,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 133,
+      "student_id": 25,
+      "class_id": 11,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 134,
+      "student_id": 25,
+      "class_id": 4,
+      "usual_score": 82,
+      "final_score": 91,
+      "total_score": 87,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 135,
+      "student_id": 25,
+      "class_id": 9,
+      "usual_score": 59,
+      "final_score": 76,
+      "total_score": 69,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 136,
+      "student_id": 25,
+      "class_id": 14,
+      "usual_score": 75,
+      "final_score": 61,
+      "total_score": 67,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 137,
+      "student_id": 26,
+      "class_id": 1,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 138,
+      "student_id": 26,
+      "class_id": 2,
+      "usual_score": 67,
+      "final_score": 70,
+      "total_score": 69,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 139,
+      "student_id": 26,
+      "class_id": 9,
+      "usual_score": 66,
+      "final_score": 89,
+      "total_score": 80,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 140,
+      "student_id": 26,
+      "class_id": 14,
+      "usual_score": 82,
+      "final_score": 74,
+      "total_score": 77,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 141,
+      "student_id": 26,
+      "class_id": 7,
+      "usual_score": 83,
+      "final_score": 55,
+      "total_score": 66,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 142,
+      "student_id": 26,
+      "class_id": 12,
+      "usual_score": 60,
+      "final_score": 90,
+      "total_score": 78,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 143,
+      "student_id": 27,
+      "class_id": 2,
+      "usual_score": 74,
+      "final_score": 83,
+      "total_score": 79,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 144,
+      "student_id": 27,
+      "class_id": 12,
+      "usual_score": 67,
+      "final_score": 53,
+      "total_score": 59,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 145,
+      "student_id": 27,
+      "class_id": 10,
+      "usual_score": 84,
+      "final_score": 69,
+      "total_score": 75,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 146,
+      "student_id": 27,
+      "class_id": 3,
+      "usual_score": 85,
+      "final_score": 50,
+      "total_score": 64,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 147,
+      "student_id": 27,
+      "class_id": 8,
+      "usual_score": 62,
+      "final_score": 85,
+      "total_score": 76,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 148,
+      "student_id": 28,
+      "class_id": 1,
+      "usual_score": 70,
+      "final_score": 79,
+      "total_score": 75,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 149,
+      "student_id": 28,
+      "class_id": 3,
+      "usual_score": 92,
+      "final_score": 63,
+      "total_score": 75,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 150,
+      "student_id": 28,
+      "class_id": 8,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 151,
+      "student_id": 28,
+      "class_id": 13,
+      "usual_score": 85,
+      "final_score": 83,
+      "total_score": 84,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 152,
+      "student_id": 28,
+      "class_id": 6,
+      "usual_score": 86,
+      "final_score": 64,
+      "total_score": 73,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 153,
+      "student_id": 28,
+      "class_id": 11,
+      "usual_score": 63,
+      "final_score": 49,
+      "total_score": 55,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 154,
+      "student_id": 29,
+      "class_id": 1,
+      "usual_score": 77,
+      "final_score": 92,
+      "total_score": 86,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 155,
+      "student_id": 29,
+      "class_id": 2,
+      "usual_score": 88,
+      "final_score": 59,
+      "total_score": 71,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 156,
+      "student_id": 29,
+      "class_id": 6,
+      "usual_score": 93,
+      "final_score": 77,
+      "total_score": 83,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 157,
+      "student_id": 29,
+      "class_id": 11,
+      "usual_score": 70,
+      "final_score": 62,
+      "total_score": 65,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 158,
+      "student_id": 29,
+      "class_id": 9,
+      "usual_score": 87,
+      "final_score": 78,
+      "total_score": 82,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 159,
+      "student_id": 30,
+      "class_id": 9,
+      "usual_score": 94,
+      "final_score": 91,
+      "total_score": 92,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 160,
+      "student_id": 30,
+      "class_id": 14,
+      "usual_score": 71,
+      "final_score": 76,
+      "total_score": 74,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 161,
+      "student_id": 30,
+      "class_id": 7,
+      "usual_score": 72,
+      "final_score": 57,
+      "total_score": 63,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 162,
+      "student_id": 30,
+      "class_id": 12,
+      "usual_score": 88,
+      "final_score": 92,
+      "total_score": 90,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 163,
+      "student_id": 30,
+      "class_id": 5,
+      "usual_score": 89,
+      "final_score": 73,
+      "total_score": 79,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 164,
+      "student_id": 31,
+      "class_id": 1,
+      "usual_score": 91,
+      "final_score": 68,
+      "total_score": 77,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 165,
+      "student_id": 31,
+      "class_id": 12,
+      "usual_score": 95,
+      "final_score": 55,
+      "total_score": 71,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 166,
+      "student_id": 31,
+      "class_id": 5,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 167,
+      "student_id": 31,
+      "class_id": 10,
+      "usual_score": 73,
+      "final_score": 71,
+      "total_score": 72,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 168,
+      "student_id": 31,
+      "class_id": 8,
+      "usual_score": 90,
+      "final_score": 87,
+      "total_score": 88,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 169,
+      "student_id": 32,
+      "class_id": 8,
+      "usual_score": 58,
+      "final_score": 50,
+      "total_score": 53,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 170,
+      "student_id": 32,
+      "class_id": 13,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 171,
+      "student_id": 32,
+      "class_id": 6,
+      "usual_score": 75,
+      "final_score": 66,
+      "total_score": 70,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 172,
+      "student_id": 33,
+      "class_id": 6,
+      "usual_score": 82,
+      "final_score": 79,
+      "total_score": 80,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 173,
+      "student_id": 33,
+      "class_id": 11,
+      "usual_score": 59,
+      "final_score": 64,
+      "total_score": 62,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 174,
+      "student_id": 33,
+      "class_id": 4,
+      "usual_score": 60,
+      "final_score": 95,
+      "total_score": 81,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 175,
+      "student_id": 33,
+      "class_id": 9,
+      "usual_score": 76,
+      "final_score": 80,
+      "total_score": 78,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 176,
+      "student_id": 33,
+      "class_id": 14,
+      "usual_score": 92,
+      "final_score": 65,
+      "total_score": 76,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 177,
+      "student_id": 34,
+      "class_id": 9,
+      "usual_score": 83,
+      "final_score": 93,
+      "total_score": 89,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 178,
+      "student_id": 34,
+      "class_id": 14,
+      "usual_score": 60,
+      "final_score": 78,
+      "total_score": 71,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 179,
+      "student_id": 34,
+      "class_id": 7,
+      "usual_score": 61,
+      "final_score": 59,
+      "total_score": 60,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 180,
+      "student_id": 34,
+      "class_id": 12,
+      "usual_score": 77,
+      "final_score": 94,
+      "total_score": 87,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 181,
+      "student_id": 34,
+      "class_id": 5,
+      "usual_score": 78,
+      "final_score": 75,
+      "total_score": 76,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 182,
+      "student_id": 35,
+      "class_id": 2,
+      "usual_score": 91,
+      "final_score": 87,
+      "total_score": 89,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 183,
+      "student_id": 35,
+      "class_id": 12,
+      "usual_score": 84,
+      "final_score": 57,
+      "total_score": 68,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 184,
+      "student_id": 35,
+      "class_id": 5,
+      "usual_score": 85,
+      "final_score": 88,
+      "total_score": 87,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 185,
+      "student_id": 35,
+      "class_id": 10,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 186,
+      "student_id": 35,
+      "class_id": 3,
+      "usual_score": 63,
+      "final_score": 54,
+      "total_score": 58,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 187,
+      "student_id": 36,
+      "class_id": 2,
+      "usual_score": 59,
+      "final_score": 50,
+      "total_score": 54,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 188,
+      "student_id": 36,
+      "class_id": 3,
+      "usual_score": 70,
+      "final_score": 67,
+      "total_score": 68,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 189,
+      "student_id": 36,
+      "class_id": 8,
+      "usual_score": 86,
+      "final_score": 52,
+      "total_score": 66,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 190,
+      "student_id": 36,
+      "class_id": 13,
+      "usual_score": 63,
+      "final_score": 87,
+      "total_score": 77,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 191,
+      "student_id": 36,
+      "class_id": 6,
+      "usual_score": 64,
+      "final_score": 68,
+      "total_score": 66,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 192,
+      "student_id": 36,
+      "class_id": 11,
+      "usual_score": 80,
+      "final_score": 53,
+      "total_score": 64,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 193,
+      "student_id": 37,
+      "class_id": 1,
+      "usual_score": 94,
+      "final_score": 96,
+      "total_score": 95,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 194,
+      "student_id": 37,
+      "class_id": 6,
+      "usual_score": 71,
+      "final_score": 81,
+      "total_score": 77,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 195,
+      "student_id": 37,
+      "class_id": 11,
+      "usual_score": 87,
+      "final_score": 66,
+      "total_score": 74,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 196,
+      "student_id": 37,
+      "class_id": 4,
+      "usual_score": 88,
+      "final_score": 97,
+      "total_score": 93,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 197,
+      "student_id": 37,
+      "class_id": 9,
+      "usual_score": 65,
+      "final_score": 82,
+      "total_score": 75,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 198,
+      "student_id": 37,
+      "class_id": 14,
+      "usual_score": 81,
+      "final_score": 67,
+      "total_score": 73,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 199,
+      "student_id": 38,
+      "class_id": 1,
+      "usual_score": 62,
+      "final_score": 59,
+      "total_score": 60,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 200,
+      "student_id": 38,
+      "class_id": 2,
+      "usual_score": 73,
+      "final_score": 76,
+      "total_score": 75,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 201,
+      "student_id": 38,
+      "class_id": 9,
+      "usual_score": 72,
+      "final_score": 95,
+      "total_score": 86,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 202,
+      "student_id": 38,
+      "class_id": 14,
+      "usual_score": 88,
+      "final_score": 80,
+      "total_score": 83,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 203,
+      "student_id": 38,
+      "class_id": 7,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 204,
+      "student_id": 38,
+      "class_id": 12,
+      "usual_score": 66,
+      "final_score": 96,
+      "total_score": 84,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 205,
+      "student_id": 39,
+      "class_id": 2,
+      "usual_score": 80,
+      "final_score": 89,
+      "total_score": 85,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 206,
+      "student_id": 39,
+      "class_id": 12,
+      "usual_score": 73,
+      "final_score": 59,
+      "total_score": 65,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 207,
+      "student_id": 39,
+      "class_id": 5,
+      "usual_score": 74,
+      "final_score": 90,
+      "total_score": 84,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 208,
+      "student_id": 39,
+      "class_id": 10,
+      "usual_score": 90,
+      "final_score": 75,
+      "total_score": 81,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 209,
+      "student_id": 39,
+      "class_id": 3,
+      "usual_score": 91,
+      "final_score": 56,
+      "total_score": 70,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 210,
+      "student_id": 39,
+      "class_id": 8,
+      "usual_score": 68,
+      "final_score": 91,
+      "total_score": 82,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 211,
+      "student_id": 40,
+      "class_id": 1,
+      "usual_score": 76,
+      "final_score": 85,
+      "total_score": 81,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 212,
+      "student_id": 40,
+      "class_id": 3,
+      "usual_score": 59,
+      "final_score": 69,
+      "total_score": 65,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 213,
+      "student_id": 40,
+      "class_id": 8,
+      "usual_score": 75,
+      "final_score": 54,
+      "total_score": 62,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 214,
+      "student_id": 40,
+      "class_id": 13,
+      "usual_score": 91,
+      "final_score": 89,
+      "total_score": 90,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 215,
+      "student_id": 40,
+      "class_id": 6,
+      "usual_score": 92,
+      "final_score": 70,
+      "total_score": 79,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 216,
+      "student_id": 40,
+      "class_id": 11,
+      "usual_score": 69,
+      "final_score": 55,
+      "total_score": 61,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 217,
+      "student_id": 41,
+      "class_id": 1,
+      "usual_score": 83,
+      "final_score": 48,
+      "total_score": 62,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 218,
+      "student_id": 41,
+      "class_id": 2,
+      "usual_score": 94,
+      "final_score": 65,
+      "total_score": 77,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 219,
+      "student_id": 41,
+      "class_id": 6,
+      "usual_score": 60,
+      "final_score": 83,
+      "total_score": 74,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 220,
+      "student_id": 41,
+      "class_id": 11,
+      "usual_score": 76,
+      "final_score": 68,
+      "total_score": 71,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 221,
+      "student_id": 41,
+      "class_id": 4,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 222,
+      "student_id": 41,
+      "class_id": 9,
+      "usual_score": 93,
+      "final_score": 84,
+      "total_score": 88,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 223,
+      "student_id": 42,
+      "class_id": 2,
+      "usual_score": 62,
+      "final_score": 78,
+      "total_score": 72,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 224,
+      "student_id": 42,
+      "class_id": 9,
+      "usual_score": 61,
+      "final_score": 97,
+      "total_score": 83,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 225,
+      "student_id": 42,
+      "class_id": 14,
+      "usual_score": 77,
+      "final_score": 82,
+      "total_score": 80,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 226,
+      "student_id": 42,
+      "class_id": 7,
+      "usual_score": 78,
+      "final_score": 63,
+      "total_score": 69,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 227,
+      "student_id": 42,
+      "class_id": 12,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 228,
+      "student_id": 42,
+      "class_id": 5,
+      "usual_score": 95,
+      "final_score": 79,
+      "total_score": 85,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 229,
+      "student_id": 43,
+      "class_id": 1,
+      "usual_score": 58,
+      "final_score": 74,
+      "total_score": 68,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 230,
+      "student_id": 43,
+      "class_id": 12,
+      "usual_score": 62,
+      "final_score": 61,
+      "total_score": 61,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 231,
+      "student_id": 43,
+      "class_id": 5,
+      "usual_score": 63,
+      "final_score": 92,
+      "total_score": 80,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 232,
+      "student_id": 43,
+      "class_id": 10,
+      "usual_score": 79,
+      "final_score": 77,
+      "total_score": 78,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 233,
+      "student_id": 43,
+      "class_id": 3,
+      "usual_score": 80,
+      "final_score": 58,
+      "total_score": 67,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 234,
+      "student_id": 43,
+      "class_id": 8,
+      "usual_score": 96,
+      "final_score": 93,
+      "total_score": 94,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 235,
+      "student_id": 44,
+      "class_id": 1,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 236,
+      "student_id": 44,
+      "class_id": 2,
+      "usual_score": 76,
+      "final_score": 54,
+      "total_score": 63,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 237,
+      "student_id": 44,
+      "class_id": 3,
+      "usual_score": 87,
+      "final_score": 71,
+      "total_score": 77,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 238,
+      "student_id": 44,
+      "class_id": 8,
+      "usual_score": 64,
+      "final_score": 56,
+      "total_score": 59,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 239,
+      "student_id": 44,
+      "class_id": 13,
+      "usual_score": 80,
+      "final_score": 91,
+      "total_score": 87,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 240,
+      "student_id": 44,
+      "class_id": 6,
+      "usual_score": 81,
+      "final_score": 72,
+      "total_score": 76,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 241,
+      "student_id": 45,
+      "class_id": 2,
+      "usual_score": 83,
+      "final_score": 67,
+      "total_score": 73,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 242,
+      "student_id": 45,
+      "class_id": 6,
+      "usual_score": 88,
+      "final_score": 85,
+      "total_score": 86,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 243,
+      "student_id": 45,
+      "class_id": 11,
+      "usual_score": 65,
+      "final_score": 70,
+      "total_score": 68,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 244,
+      "student_id": 45,
+      "class_id": 4,
+      "usual_score": 66,
+      "final_score": 51,
+      "total_score": 57,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 245,
+      "student_id": 45,
+      "class_id": 9,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 246,
+      "student_id": 46,
+      "class_id": 1,
+      "usual_score": 79,
+      "final_score": 63,
+      "total_score": 69,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 247,
+      "student_id": 46,
+      "class_id": 9,
+      "usual_score": 89,
+      "final_score": 49,
+      "total_score": 65,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 248,
+      "student_id": 46,
+      "class_id": 7,
+      "usual_score": 67,
+      "final_score": 65,
+      "total_score": 66,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 249,
+      "student_id": 46,
+      "class_id": 12,
+      "usual_score": 83,
+      "final_score": 50,
+      "total_score": 63,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 250,
+      "student_id": 46,
+      "class_id": 5,
+      "usual_score": 84,
+      "final_score": 81,
+      "total_score": 82,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 251,
+      "student_id": 47,
+      "class_id": 1,
+      "usual_score": 86,
+      "final_score": 76,
+      "total_score": 80,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 252,
+      "student_id": 47,
+      "class_id": 2,
+      "usual_score": 58,
+      "final_score": 93,
+      "total_score": 79,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 253,
+      "student_id": 47,
+      "class_id": 5,
+      "usual_score": 91,
+      "final_score": 94,
+      "total_score": 93,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 254,
+      "student_id": 47,
+      "class_id": 10,
+      "usual_score": 68,
+      "final_score": 79,
+      "total_score": 75,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 255,
+      "student_id": 47,
+      "class_id": 3,
+      "usual_score": 69,
+      "final_score": 60,
+      "total_score": 64,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 256,
+      "student_id": 48,
+      "class_id": 2,
+      "usual_score": 65,
+      "final_score": 56,
+      "total_score": 60,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 257,
+      "student_id": 48,
+      "class_id": 3,
+      "usual_score": 76,
+      "final_score": 73,
+      "total_score": 74,
+      "state": "ARCHIVED"
+    },
+    {
+      "grade_id": 258,
+      "student_id": 48,
+      "class_id": 8,
+      "usual_score": 92,
+      "final_score": 58,
+      "total_score": 72,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 259,
+      "student_id": 48,
+      "class_id": 6,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 260,
+      "student_id": 48,
+      "class_id": 11,
+      "usual_score": 86,
+      "final_score": 59,
+      "total_score": 70,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 261,
+      "student_id": 49,
+      "class_id": 1,
+      "usual_score": 61,
+      "final_score": 52,
+      "total_score": 56,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 262,
+      "student_id": 49,
+      "class_id": 6,
+      "usual_score": 77,
+      "final_score": 87,
+      "total_score": 83,
+      "state": "SUBMITTED"
+    },
+    {
+      "grade_id": 263,
+      "student_id": 49,
+      "class_id": 4,
+      "usual_score": 94,
+      "final_score": 53,
+      "total_score": 69,
+      "state": "DRAFT"
+    },
+    {
+      "grade_id": 264,
+      "student_id": 49,
+      "class_id": 9,
+      "usual_score": 71,
+      "final_score": 88,
+      "total_score": 81,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 265,
+      "student_id": 49,
+      "class_id": 14,
+      "usual_score": 52,
+      "final_score": 44,
+      "total_score": 47,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 266,
+      "student_id": 50,
+      "class_id": 1,
+      "usual_score": 68,
+      "final_score": 65,
+      "total_score": 66,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 267,
+      "student_id": 50,
+      "class_id": 2,
+      "usual_score": 79,
+      "final_score": 82,
+      "total_score": 81,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 268,
+      "student_id": 50,
+      "class_id": 9,
+      "usual_score": 78,
+      "final_score": 51,
+      "total_score": 62,
+      "state": "REVIEWED"
+    },
+    {
+      "grade_id": 269,
+      "student_id": 50,
+      "class_id": 14,
+      "usual_score": 94,
+      "final_score": 86,
+      "total_score": 89,
+      "state": "PUBLISHED"
+    },
+    {
+      "grade_id": 270,
+      "student_id": 50,
+      "class_id": 7,
+      "usual_score": 95,
+      "final_score": 67,
+      "total_score": 78,
+      "state": "SUBMITTED"
+    }
+  ],
+  "audit_logs": [
+    {
+      "audit_id": 1,
+      "actor_id": 5,
+      "actor_name": "王五",
+      "actor_role": "admin",
+      "operated_at": "2026-12-27T16:40:00+08:00",
+      "ip": "10.20.8.21",
+      "object_type": "grade",
+      "object_id": 1,
+      "before_value": null,
+      "after_value": "{\"summary\": \"确认发布\"}",
+      "reason": "2026-12-27 16:40 完成期末考试排考审核",
+      "trace_id": "seed-audit-1"
+    },
+    {
+      "audit_id": 2,
+      "actor_id": 5,
+      "actor_name": "王五",
+      "actor_role": "admin",
+      "operated_at": "2026-12-27T15:20:00+08:00",
+      "ip": "10.20.8.22",
+      "object_type": "announcement",
+      "object_id": 1,
+      "before_value": null,
+      "after_value": "{\"summary\": \"发布通知\"}",
+      "reason": "2026-12-27 15:20 发布期末考试安排通知",
+      "trace_id": "seed-audit-2"
+    },
+    {
+      "audit_id": 3,
+      "actor_id": 6,
+      "actor_name": "刘洋",
+      "actor_role": "college_admin",
+      "operated_at": "2026-12-27T11:05:00+08:00",
+      "ip": "10.20.8.23",
+      "object_type": "course",
+      "object_id": 8,
+      "before_value": null,
+      "after_value": "{\"summary\": \"更新课程\"}",
+      "reason": "2026-12-27 11:05 核对概率论课程信息",
+      "trace_id": "seed-audit-3"
+    },
+    {
+      "audit_id": 4,
+      "actor_id": 5,
+      "actor_name": "王五",
+      "actor_role": "admin",
+      "operated_at": "2026-12-26T17:30:00+08:00",
+      "ip": "10.20.8.24",
+      "object_type": "program_requirement",
+      "object_id": 1,
+      "before_value": null,
+      "after_value": "{\"summary\": \"维护培养方案\"}",
+      "reason": "2026-12-26 17:30 更新软件工程培养方案",
+      "trace_id": "seed-audit-4"
+    },
+    {
+      "audit_id": 5,
+      "actor_id": 9,
+      "actor_name": "张伟",
+      "actor_role": "teacher",
+      "operated_at": "2026-12-26T10:15:00+08:00",
+      "ip": "10.20.8.25",
+      "object_type": "grade",
+      "object_id": 6,
+      "before_value": null,
+      "after_value": "{\"summary\": \"提交成绩\"}",
+      "reason": "2026-12-26 10:15 提交程序设计基础平时成绩",
+      "trace_id": "seed-audit-5"
+    }
+  ],
+  "config": [
+    {
+      "key": "usual_weight",
+      "value": "0.4"
+    },
+    {
+      "key": "final_weight",
+      "value": "0.6"
+    },
+    {
+      "key": "max_credit",
+      "value": "24"
+    },
+    {
+      "key": "default_term",
+      "value": "2026-fall"
+    },
+    {
+      "key": "seed_version",
+      "value": "v2"
+    }
+  ],
+  "classrooms": [
+    {
+      "room_id": 1,
+      "name": "A101",
+      "building": "第一教学楼",
+      "capacity": 60,
+      "kind": "智慧教室",
+      "equipment": "双屏投影、录播、无线投屏"
+    },
+    {
+      "room_id": 2,
+      "name": "A102",
+      "building": "第一教学楼",
+      "capacity": 50,
+      "kind": "智慧教室",
+      "equipment": "投影、电子白板"
+    },
+    {
+      "room_id": 3,
+      "name": "A103",
+      "building": "第一教学楼",
+      "capacity": 50,
+      "kind": "普通教室",
+      "equipment": "投影、音响"
+    },
+    {
+      "room_id": 4,
+      "name": "A201",
+      "building": "第一教学楼",
+      "capacity": 48,
+      "kind": "普通教室",
+      "equipment": "投影"
+    },
+    {
+      "room_id": 5,
+      "name": "B203",
+      "building": "文科楼",
+      "capacity": 48,
+      "kind": "语言教室",
+      "equipment": "语言实验系统、耳麦"
+    },
+    {
+      "room_id": 6,
+      "name": "B204",
+      "building": "文科楼",
+      "capacity": 36,
+      "kind": "研讨教室",
+      "equipment": "移动桌椅、电子屏"
+    },
+    {
+      "room_id": 7,
+      "name": "C301",
+      "building": "信息楼",
+      "capacity": 56,
+      "kind": "机房",
+      "equipment": "56台工作站、双屏"
+    },
+    {
+      "room_id": 8,
+      "name": "C302",
+      "building": "信息楼",
+      "capacity": 48,
+      "kind": "机房",
+      "equipment": "48台工作站、网络实验设备"
+    },
+    {
+      "room_id": 9,
+      "name": "C305",
+      "building": "信息楼",
+      "capacity": 40,
+      "kind": "人工智能实验室",
+      "equipment": "GPU工作站×20、协作屏"
+    },
+    {
+      "room_id": 10,
+      "name": "L101",
+      "building": "学术报告厅",
+      "capacity": 120,
+      "kind": "大型报告厅",
+      "equipment": "双投影、同声传译、录播"
+    }
+  ],
+  "exams": [
+    {
+      "exam_id": 1,
+      "class_id": 1,
+      "name": "2026年秋季高等数学期中考试",
+      "exam_type": "期中",
+      "exam_date": "2026-12-30",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "room": "A101",
+      "invigilator": "李四",
+      "status": "SCHEDULED"
+    },
+    {
+      "exam_id": 2,
+      "class_id": 2,
+      "name": "大学英语综合能力测试",
+      "exam_type": "随堂测试",
+      "exam_date": "2026-12-29",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "room": "B203",
+      "invigilator": "王芳",
+      "status": "SCHEDULED"
+    },
+    {
+      "exam_id": 3,
+      "class_id": 4,
+      "name": "程序设计基础上机考试",
+      "exam_type": "上机",
+      "exam_date": "2027-01-04",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "room": "C301",
+      "invigilator": "张伟",
+      "status": "SCHEDULED"
+    },
+    {
+      "exam_id": 4,
+      "class_id": 5,
+      "name": "线性代数随堂测验",
+      "exam_type": "期中",
+      "exam_date": "2026-12-26",
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "room": "A103",
+      "invigilator": "李四",
+      "status": "FINISHED"
+    },
+    {
+      "exam_id": 5,
+      "class_id": 6,
+      "name": "数据结构课程设计答辩",
+      "exam_type": "考查",
+      "exam_date": "2027-01-06",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "room": "C302",
+      "invigilator": "张伟",
+      "status": "SCHEDULED"
+    },
+    {
+      "exam_id": 6,
+      "class_id": 8,
+      "name": "概率统计期末模拟测试",
+      "exam_type": "模考",
+      "exam_date": "2027-01-03",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "room": "C304",
+      "invigilator": "李四",
+      "status": "SCHEDULED"
+    },
+    {
+      "exam_id": 7,
+      "class_id": 13,
+      "name": "学术英语写作能力测评",
+      "exam_type": "期末考试",
+      "exam_date": "2027-01-07",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "room": "B204",
+      "invigilator": "王芳",
+      "status": "SCHEDULED"
+    }
+  ],
+  "announcements": [
+    {
+      "announcement_id": 1,
+      "title": "关于2026年秋季学期期末考试安排的通知",
+      "category": "考试安排",
+      "pinned": 1,
+      "target_role": "all",
+      "publisher_id": 5,
+      "published_at": "2026-12-27T09:00:00+08:00",
+      "content": "期末考试将于2027年1月4日至1月15日举行。请同学们登录教务系统核对个人考试时间与考场，携带学生证提前15分钟入场。确有冲突请于12月31日前向学院教务办公室提交书面说明。"
+    },
+    {
+      "announcement_id": 2,
+      "title": "2026年秋季学期选课补退选工作提醒",
+      "category": "选课提醒",
+      "pinned": 1,
+      "target_role": "student",
+      "publisher_id": 5,
+      "published_at": "2026-12-26T14:30:00+08:00",
+      "content": "补退选阶段开放至12月31日18:00。请同学们合理安排学分负荷，先修课程须取得合格成绩；教学班容量已满时可进入候补队列，系统按先后顺序通知递补。"
+    },
+    {
+      "announcement_id": 3,
+      "title": "关于开展本学期学生网上评教的通知",
+      "category": "教务通知",
+      "pinned": 0,
+      "target_role": "student",
+      "publisher_id": 5,
+      "published_at": "2026-12-24T10:00:00+08:00",
+      "content": "学生评教现已开放，请对本学期已选课程的教学态度、教学内容与考核负荷进行客观评价。评教采用实名提交、汇总匿名展示，每位同学每门课程提交一次。"
+    },
+    {
+      "announcement_id": 4,
+      "title": "期末成绩录入与审核时间节点",
+      "category": "教务通知",
+      "pinned": 0,
+      "target_role": "teacher",
+      "publisher_id": 5,
+      "published_at": "2026-12-23T16:00:00+08:00",
+      "content": "任课教师请于2027年1月10日前完成成绩录入并提交审核；教学院长于1月12日前完成复核，教务管理员确认后统一发布。已发布成绩需修改时请填写变更原因并履行审核。"
+    },
+    {
+      "announcement_id": 5,
+      "title": "数学学院青年教师教学观摩活动",
+      "category": "教学发展",
+      "pinned": 0,
+      "target_role": "teacher",
+      "publisher_id": 6,
+      "published_at": "2026-12-22T11:00:00+08:00",
+      "content": "本周五下午在A201举办青年教师教学观摩与教学研讨会，请数学学院专任教师协调时间参加。本次观摩计入教师教学发展活动学时。"
+    },
+    {
+      "announcement_id": 6,
+      "title": "图书馆期末延时开放服务通知",
+      "category": "校园服务",
+      "pinned": 0,
+      "target_role": "all",
+      "publisher_id": 5,
+      "published_at": "2026-12-21T08:30:00+08:00",
+      "content": "12月28日至1月15日，图书馆自习区开放时间延长至23:30，考研资料专区与小组研讨室正常预约使用。请文明使用座位，离馆时随身带走个人物品。"
+    },
+    {
+      "announcement_id": 7,
+      "title": "元旦假期教学安排调整",
+      "category": "教务通知",
+      "pinned": 0,
+      "target_role": "all",
+      "publisher_id": 5,
+      "published_at": "2026-12-20T09:00:00+08:00",
+      "content": "2027年1月1日至1月3日全校停课，原定周末教学安排不再另行补课。请各任课教师合理调整教学进度，提前布置假期学习任务。"
+    },
+    {
+      "announcement_id": 8,
+      "title": "2027年春季学期教材征订公示",
+      "category": "教务通知",
+      "pinned": 0,
+      "target_role": "teacher",
+      "publisher_id": 5,
+      "published_at": "2026-12-18T15:00:00+08:00",
+      "content": "2027年春季学期教材征订清单已汇总，请各开课学院核对教材版本、ISBN及出版社信息，如有调整请于本月25日前反馈教务处。"
+    }
+  ],
+  "evaluations": [
+    {
+      "evaluation_id": 1,
+      "student_id": 3,
+      "class_id": 1,
+      "teaching_score": 3,
+      "content_score": 4,
+      "workload_score": 5,
+      "comment": "课程内容充实，希望期末复习提纲更详细。",
+      "created_at": "2026-12-21T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 2,
+      "student_id": 4,
+      "class_id": 2,
+      "teaching_score": 4,
+      "content_score": 5,
+      "workload_score": 2,
+      "comment": "老师很负责，案例分析帮助理解抽象概念。",
+      "created_at": "2026-12-22T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 3,
+      "student_id": 5,
+      "class_id": 1,
+      "teaching_score": 5,
+      "content_score": 3,
+      "workload_score": 3,
+      "comment": "老师讲解由浅入深，课堂例题很有代表性。",
+      "created_at": "2026-12-23T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 4,
+      "student_id": 6,
+      "class_id": 2,
+      "teaching_score": 3,
+      "content_score": 4,
+      "workload_score": 4,
+      "comment": "节奏适中，作业反馈及时，建议增加上机实践。",
+      "created_at": "2026-12-24T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 5,
+      "student_id": 7,
+      "class_id": 1,
+      "teaching_score": 4,
+      "content_score": 5,
+      "workload_score": 5,
+      "comment": "课堂互动充分，答疑耐心。",
+      "created_at": "2026-12-25T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 6,
+      "student_id": 8,
+      "class_id": 2,
+      "teaching_score": 5,
+      "content_score": 3,
+      "workload_score": 2,
+      "comment": "课程内容充实，希望期末复习提纲更详细。",
+      "created_at": "2026-12-18T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 7,
+      "student_id": 9,
+      "class_id": 1,
+      "teaching_score": 3,
+      "content_score": 4,
+      "workload_score": 3,
+      "comment": "老师很负责，案例分析帮助理解抽象概念。",
+      "created_at": "2026-12-19T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 8,
+      "student_id": 10,
+      "class_id": 2,
+      "teaching_score": 4,
+      "content_score": 5,
+      "workload_score": 4,
+      "comment": "老师讲解由浅入深，课堂例题很有代表性。",
+      "created_at": "2026-12-20T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 9,
+      "student_id": 11,
+      "class_id": 1,
+      "teaching_score": 5,
+      "content_score": 3,
+      "workload_score": 5,
+      "comment": "节奏适中，作业反馈及时，建议增加上机实践。",
+      "created_at": "2026-12-21T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 10,
+      "student_id": 12,
+      "class_id": 2,
+      "teaching_score": 3,
+      "content_score": 4,
+      "workload_score": 2,
+      "comment": "课堂互动充分，答疑耐心。",
+      "created_at": "2026-12-22T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 11,
+      "student_id": 13,
+      "class_id": 1,
+      "teaching_score": 4,
+      "content_score": 5,
+      "workload_score": 3,
+      "comment": "课程内容充实，希望期末复习提纲更详细。",
+      "created_at": "2026-12-23T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 12,
+      "student_id": 14,
+      "class_id": 2,
+      "teaching_score": 5,
+      "content_score": 3,
+      "workload_score": 4,
+      "comment": "老师很负责，案例分析帮助理解抽象概念。",
+      "created_at": "2026-12-24T19:20:00+08:00"
+    },
+    {
+      "evaluation_id": 13,
+      "student_id": 15,
+      "class_id": 1,
+      "teaching_score": 3,
+      "content_score": 4,
+      "workload_score": 5,
+      "comment": "老师讲解由浅入深，课堂例题很有代表性。",
+      "created_at": "2026-12-25T19:20:00+08:00"
+    }
+  ],
+  "textbooks": [
+    {
+      "textbook_id": 1,
+      "course_id": 1,
+      "title": "高等数学（上册）（第八版）",
+      "isbn": "978-7-04-059293-2",
+      "author": "同济大学数学科学学院",
+      "publisher": "高等教育出版社",
+      "edition": "第八版",
+      "price": 52.8,
+      "stock": 260
+    },
+    {
+      "textbook_id": 2,
+      "course_id": 1,
+      "title": "高等数学学习辅导与习题全解",
+      "isbn": "978-7-04-060151-1",
+      "author": "同济大学数学科学学院",
+      "publisher": "高等教育出版社",
+      "edition": "第一版",
+      "price": 46.0,
+      "stock": 120
+    },
+    {
+      "textbook_id": 3,
+      "course_id": 2,
+      "title": "工程数学 线性代数（第七版）",
+      "isbn": "978-7-04-058851-5",
+      "author": "同济大学数学科学学院",
+      "publisher": "高等教育出版社",
+      "edition": "第七版",
+      "price": 35.4,
+      "stock": 210
+    },
+    {
+      "textbook_id": 4,
+      "course_id": 3,
+      "title": "新视野大学英语读写教程1",
+      "isbn": "978-7-5213-3901-9",
+      "author": "郑树棠",
+      "publisher": "外语教学与研究出版社",
+      "edition": "第四版",
+      "price": 62.9,
+      "stock": 320
+    },
+    {
+      "textbook_id": 5,
+      "course_id": 3,
+      "title": "大学英语综合训练",
+      "isbn": "978-7-5213-4128-6",
+      "author": "刘芹",
+      "publisher": "外语教学与研究出版社",
+      "edition": "第三版",
+      "price": 39.8,
+      "stock": 180
+    },
+    {
+      "textbook_id": 6,
+      "course_id": 4,
+      "title": "C程序设计语言（第2版）",
+      "isbn": "978-7-111-12806-7",
+      "author": "Brian W. Kernighan",
+      "publisher": "机械工业出版社",
+      "edition": "第二版",
+      "price": 45.0,
+      "stock": 160
+    },
+    {
+      "textbook_id": 7,
+      "course_id": 5,
+      "title": "数据结构（C语言版）",
+      "isbn": "978-7-302-14751-0",
+      "author": "严蔚敏、吴伟民",
+      "publisher": "清华大学出版社",
+      "edition": "第一版",
+      "price": 49.0,
+      "stock": 190
+    },
+    {
+      "textbook_id": 8,
+      "course_id": 6,
+      "title": "数据库系统概论（第6版）",
+      "isbn": "978-7-04-059005-3",
+      "author": "王珊、杜小勇、陈红",
+      "publisher": "高等教育出版社",
+      "edition": "第六版",
+      "price": 56.0,
+      "stock": 150
+    },
+    {
+      "textbook_id": 9,
+      "course_id": 7,
+      "title": "计算机网络（第8版）",
+      "isbn": "978-7-121-43859-5",
+      "author": "谢希仁",
+      "publisher": "电子工业出版社",
+      "edition": "第八版",
+      "price": 59.0,
+      "stock": 170
+    },
+    {
+      "textbook_id": 10,
+      "course_id": 8,
+      "title": "概率论与数理统计教程（第三版）",
+      "isbn": "978-7-04-063380-5",
+      "author": "茆诗松、程依明、濮晓龙",
+      "publisher": "高等教育出版社",
+      "edition": "第三版",
+      "price": 54.5,
+      "stock": 140
+    },
+    {
+      "textbook_id": 11,
+      "course_id": 9,
+      "title": "中国近现代史纲要（2023年版）",
+      "isbn": "978-7-04-059903-2",
+      "author": "本书编写组",
+      "publisher": "高等教育出版社",
+      "edition": "2023年版",
+      "price": 28.0,
+      "stock": 420
+    },
+    {
+      "textbook_id": 12,
+      "course_id": 11,
+      "title": "人工智能：现代方法（第4版）",
+      "isbn": "978-7-115-59899-3",
+      "author": "斯图尔特·罗素",
+      "publisher": "人民邮电出版社",
+      "edition": "第四版",
+      "price": 128.0,
+      "stock": 90
+    }
+  ],
+  "program_requirements": [
+    {
+      "requirement_id": 1,
+      "major_id": 1,
+      "course_id": 1,
+      "requirement_type": "必修",
+      "min_credit": 4
+    },
+    {
+      "requirement_id": 2,
+      "major_id": 1,
+      "course_id": 2,
+      "requirement_type": "必修",
+      "min_credit": 3
+    },
+    {
+      "requirement_id": 3,
+      "major_id": 1,
+      "course_id": 4,
+      "requirement_type": "必修",
+      "min_credit": 3
+    },
+    {
+      "requirement_id": 4,
+      "major_id": 1,
+      "course_id": 5,
+      "requirement_type": "必修",
+      "min_credit": 4
+    },
+    {
+      "requirement_id": 5,
+      "major_id": 1,
+      "course_id": 6,
+      "requirement_type": "必修",
+      "min_credit": 3
+    },
+    {
+      "requirement_id": 6,
+      "major_id": 1,
+      "course_id": 7,
+      "requirement_type": "必修",
+      "min_credit": 3
+    },
+    {
+      "requirement_id": 7,
+      "major_id": 1,
+      "course_id": 11,
+      "requirement_type": "选修",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 8,
+      "major_id": 1,
+      "course_id": 13,
+      "requirement_type": "必修",
+      "min_credit": 4
+    },
+    {
+      "requirement_id": 9,
+      "major_id": 1,
+      "course_id": 9,
+      "requirement_type": "通识",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 10,
+      "major_id": 1,
+      "course_id": 10,
+      "requirement_type": "通识",
+      "min_credit": 1
+    },
+    {
+      "requirement_id": 11,
+      "major_id": 2,
+      "course_id": 1,
+      "requirement_type": "必修",
+      "min_credit": 4
+    },
+    {
+      "requirement_id": 12,
+      "major_id": 2,
+      "course_id": 2,
+      "requirement_type": "必修",
+      "min_credit": 3
+    },
+    {
+      "requirement_id": 13,
+      "major_id": 2,
+      "course_id": 8,
+      "requirement_type": "必修",
+      "min_credit": 3
+    },
+    {
+      "requirement_id": 14,
+      "major_id": 2,
+      "course_id": 9,
+      "requirement_type": "通识",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 15,
+      "major_id": 2,
+      "course_id": 10,
+      "requirement_type": "通识",
+      "min_credit": 1
+    },
+    {
+      "requirement_id": 16,
+      "major_id": 2,
+      "course_id": 11,
+      "requirement_type": "选修",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 17,
+      "major_id": 2,
+      "course_id": 3,
+      "requirement_type": "选修",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 18,
+      "major_id": 3,
+      "course_id": 3,
+      "requirement_type": "必修",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 19,
+      "major_id": 3,
+      "course_id": 12,
+      "requirement_type": "必修",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 20,
+      "major_id": 3,
+      "course_id": 9,
+      "requirement_type": "通识",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 21,
+      "major_id": 3,
+      "course_id": 10,
+      "requirement_type": "通识",
+      "min_credit": 1
+    },
+    {
+      "requirement_id": 22,
+      "major_id": 3,
+      "course_id": 11,
+      "requirement_type": "选修",
+      "min_credit": 2
+    },
+    {
+      "requirement_id": 23,
+      "major_id": 3,
+      "course_id": 1,
+      "requirement_type": "选修",
+      "min_credit": 4
+    },
+    {
+      "requirement_id": 24,
+      "major_id": 3,
+      "course_id": 2,
+      "requirement_type": "选修",
+      "min_credit": 3
+    }
+  ]
+}
