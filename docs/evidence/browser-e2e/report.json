@@ -1,0 +1,211 @@
+{
+  "base": "http://127.0.0.1:8877",
+  "startedAt": "2026-12-27T17:19:15.355Z",
+  "steps": [
+    {
+      "name": "直接调用管理员重置接口，确认种子基线",
+      "seed_version": "v2",
+      "enrollments": 300,
+      "grades": 270
+    },
+    {
+      "name": "管理员在页面二次确认重置数据",
+      "success": true,
+      "seed_version": "v2"
+    },
+    {
+      "name": "学生在选课中心选修CS202，页面与接口均显示21学分",
+      "credit_total": 21,
+      "class_id": 7
+    },
+    {
+      "name": "学生在确认弹窗退选CS202，页面与接口恢复18学分",
+      "state": "DROPPED",
+      "credit_total": 18
+    },
+    {
+      "name": "教师保存整班21条草稿，张三总评按规则更新为89",
+      "count": 21,
+      "total_score": 89
+    },
+    {
+      "name": "教师提交审核，整班进入只读SUBMITTED",
+      "count": 21,
+      "total_score": 89
+    },
+    {
+      "name": "管理员退回成绩；未填原因被页面拦截，填写原因后整班回到DRAFT",
+      "count": 21
+    },
+    {
+      "name": "教师按退回意见修改并重新提交，张三期末88、总评91",
+      "count": 21,
+      "total_score": 91
+    },
+    {
+      "name": "管理员审核通过，整班进入REVIEWED等待发布",
+      "count": 21
+    },
+    {
+      "name": "管理员正式发布成绩，整班进入PUBLISHED",
+      "count": 21,
+      "total_score": 91
+    },
+    {
+      "name": "管理员二次确认修改已发布成绩并填写原因，张三总评更新为92",
+      "updated": 1,
+      "total_score": 92
+    },
+    {
+      "name": "管理员归档成绩，整班进入ARCHIVED终态",
+      "count": 21,
+      "total_score": 92
+    },
+    {
+      "name": "审计覆盖选退课及成绩草稿、提交、退回、重提、审核、发布、更正、归档，均留操作者与前后快照",
+      "total": 16,
+      "newRecords": 11,
+      "gradeWorkflowRecords": 9
+    },
+    {
+      "name": "学生端成绩页实际显示已归档的线性代数92分",
+      "rows": 4
+    },
+    {
+      "name": "验收结束重置服务数据，健康检查正常且回到v2种子基线",
+      "status": "ok",
+      "enrollments": 300,
+      "grades": 270
+    }
+  ],
+  "screenshots": [
+    "docs/evidence/browser-e2e/01-admin-testdata.png",
+    "docs/evidence/browser-e2e/02-admin-reset-complete.png",
+    "docs/evidence/browser-e2e/03-student-before-enroll.png",
+    "docs/evidence/browser-e2e/04-student-enrolled.png",
+    "docs/evidence/browser-e2e/05-student-dropped.png",
+    "docs/evidence/browser-e2e/06-teacher-draft.png",
+    "docs/evidence/browser-e2e/07-teacher-saved.png",
+    "docs/evidence/browser-e2e/08-teacher-submitted.png",
+    "docs/evidence/browser-e2e/09-admin-submitted.png",
+    "docs/evidence/browser-e2e/10-admin-rejected.png",
+    "docs/evidence/browser-e2e/11-teacher-reedited.png",
+    "docs/evidence/browser-e2e/12-admin-reviewed.png",
+    "docs/evidence/browser-e2e/13-admin-published.png",
+    "docs/evidence/browser-e2e/14-admin-amended.png",
+    "docs/evidence/browser-e2e/15-admin-archived.png",
+    "docs/evidence/browser-e2e/16-admin-audit.png",
+    "docs/evidence/browser-e2e/17-student-final-grades.png"
+  ],
+  "issues": [],
+  "audit": {
+    "total": 16,
+    "newRecords": 11,
+    "gradeWorkflowRecords": 9,
+    "gradeReasons": [
+      "成绩归档",
+      "复核更正：依据成绩复核表调整张三平时与期末成绩",
+      "2026 秋季学期成绩发布",
+      "经复核，成绩录入与试卷一致，同意发布",
+      "提交成绩审核",
+      "保存成绩草稿",
+      "请核对张三的期末成绩录入",
+      "提交成绩审核",
+      "保存成绩草稿"
+    ],
+    "samples": [
+      {
+        "actor": "王五",
+        "object": "grade",
+        "reason": "成绩归档"
+      },
+      {
+        "actor": "王五",
+        "object": "grade",
+        "reason": "复核更正：依据成绩复核表调整张三平时与期末成绩"
+      },
+      {
+        "actor": "王五",
+        "object": "grade",
+        "reason": "2026 秋季学期成绩发布"
+      },
+      {
+        "actor": "王五",
+        "object": "grade",
+        "reason": "经复核，成绩录入与试卷一致，同意发布"
+      },
+      {
+        "actor": "李四",
+        "object": "grade",
+        "reason": "提交成绩审核"
+      },
+      {
+        "actor": "李四",
+        "object": "grade",
+        "reason": "保存成绩草稿"
+      },
+      {
+        "actor": "王五",
+        "object": "grade",
+        "reason": "请核对张三的期末成绩录入"
+      },
+      {
+        "actor": "李四",
+        "object": "grade",
+        "reason": "提交成绩审核"
+      },
+      {
+        "actor": "李四",
+        "object": "grade",
+        "reason": "保存成绩草稿"
+      },
+      {
+        "actor": "张三",
+        "object": "enrollment",
+        "reason": "学生退课"
+      },
+      {
+        "actor": "张三",
+        "object": "enrollment",
+        "reason": "学生选课"
+      }
+    ]
+  },
+  "studentGrades": [
+    "高等数学AMATH101李四4888385良好已发布",
+    "大学英语ENGL101王芳2827578中等已发布",
+    "线性代数MATH102李四3969092优秀已归档",
+    "人工智能导论AI101李四2888284良好已发布"
+  ],
+  "finalState": {
+    "health": {
+      "status": "ok",
+      "db": "D:\\Project\\SE\\runs\\formal-education-20261227\\logs\\delivery-e2e-v2.db",
+      "seed_time": "2026-12-28T01:19:23+08:00",
+      "seed_version": "v2"
+    },
+    "counts": {
+      "users": 9,
+      "colleges": 4,
+      "majors": 3,
+      "students": 50,
+      "courses": 14,
+      "classes": 14,
+      "class_schedule": 28,
+      "enrollments": 300,
+      "waitlist": 4,
+      "grades": 270,
+      "classrooms": 10,
+      "exams": 7,
+      "announcements": 8,
+      "evaluations": 13,
+      "textbooks": 12,
+      "program_requirements": 24,
+      "audit_logs": 5,
+      "sessions": 37,
+      "config": 5
+    }
+  },
+  "result": "PASS",
+  "finishedAt": "2026-12-27T17:19:24.015Z"
+}
